@@ -628,8 +628,8 @@ function Library({ saved, update }: { saved: Save[]; update: (s: Save[]) => void
         </div>
         <p className="muted">
           {t(
-            '仅保留最近 24 个分支，切换前自动保存。导出文件可跨设备恢复。',
-            'Keeps 24 local snapshots. Switching saves your work. Export a file to move devices.',
+            '仅保留最近 24 个分支，切换前自动保存。导出文件可跨设备恢复。如需导入本地官方 GRID 日志，可先运行 python -m tools.grid_import 转换。',
+            'Keeps 24 local snapshots. Switching saves your work. Export a file to move devices. To load a local GRID LoL feed, convert it first with python -m tools.grid_import.',
           )}
         </p>
         <button className="listBtn" onClick={() => restore(quickDemo())}>

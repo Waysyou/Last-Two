@@ -272,6 +272,8 @@ def _parse_session(
                             char = player.get("character") or {}
                             cname = char.get("name") or char.get("id")
                             role_raw = player.get("role") or player.get("position")
+                            if not role_raw and isinstance(player.get("roles"), list) and player["roles"]:
+                                role_raw = player["roles"][0]
                             if isinstance(cname, str) and isinstance(role_raw, str):
                                 cid = lookup.get(_norm(cname))
                                 role = ROLE_ALIASES.get(_norm(role_raw))
@@ -370,7 +372,11 @@ def _parse_session(
 
     kept_games = [gid for gid in game_order if gid not in rolled_back and game_drafts.get(gid)]
     valid = True if final_state is None else bool(final_state.get("valid", True))
-    fmt_raw = str(((final_state or {}).get("format") or {}).get("name-shortened") or "")
+    raw_format = (final_state or {}).get("format")
+    if isinstance(raw_format, dict):
+        fmt_raw = str(raw_format.get("name-shortened") or raw_format.get("name") or "")
+    else:
+        fmt_raw = str(raw_format or "")
     best_of = 3 if "3" in fmt_raw and len(kept_games) <= 3 else 5
 
     return {

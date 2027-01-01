@@ -360,7 +360,7 @@ class GridImportTests(unittest.TestCase):
                     "seriesState": {
                         "id": "900004",
                         "valid": True,
-                        "format": {"name-shortened": "best-of-3"},
+                        "format": "best-of-3",
                         "teams": teams,
                         "games": [
                             {
@@ -369,8 +369,20 @@ class GridImportTests(unittest.TestCase):
                                 "finished": True,
                                 "draftActions": list(reversed(draft_actions)),
                                 "teams": [
-                                    {"id": "1", "name": "BlueOrg", "side": "blue", "won": False},
-                                    {"id": "2", "name": "RedOrg", "side": "red", "won": True},
+                                    {
+                                        "id": "1",
+                                        "name": "BlueOrg",
+                                        "side": "blue",
+                                        "won": False,
+                                        "players": [{"character": {"name": "Aatrox"}, "roles": []}],
+                                    },
+                                    {
+                                        "id": "2",
+                                        "name": "RedOrg",
+                                        "side": "red",
+                                        "won": True,
+                                        "players": [{"character": {"name": "Vi"}, "roles": ["jungle"]}],
+                                    },
                                 ],
                             }
                         ],
@@ -390,6 +402,7 @@ class GridImportTests(unittest.TestCase):
             self.assertEqual(payload["series"]["games"][0]["first"], 1)
             self.assertEqual(payload["series"]["games"][0]["blue"], 0)
             self.assertEqual(payload["series"]["games"][0]["result"], 1)
+            self.assertEqual(payload["series"]["games"][0]["pins"], {"Vi": "jng"})
             with self.assertRaisesRegex(ValueError, "deviates from standard draft order"):
                 convert_grid_feed(p_bad)
         finally:

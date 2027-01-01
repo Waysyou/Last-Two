@@ -4,7 +4,7 @@ All checks below target the offline v2.0.0 build and bundled data snapshot with 
 
 | Check | Result and scope |
 | --- | --- |
-| Python unittest | **13 / 13 passed** (`9` archive/oracle/case-study tests + `4` synthetic GRID importer tests covering red-first priority, aliases, undo/rollback, multi-session selection, `draftActions` fallback, Fearless rejection and non-standard order rejection). |
+| Python unittest | **13 / 13 passed** (`9` archive/oracle/case-study tests + `4` synthetic GRID importer tests covering red-first priority, aliases, undo/rollback, multi-session selection, `draftActions` fallback, string `format` / list `roles`, Fearless rejection and non-standard order rejection). Also smoke-tested locally against one real official GRID LoL BO3 feed (`2885344`, 3 games × 20 turns, decoded cleanly via `src/validate.ts`), then deleted immediately with zero GRID data retained. |
 | Oracle & case study | **Passed**. Verified `(2841, 1118, 173)` replay archive; exact agreement across `base`, `+VL`, `+SA`, `+VW` (`19/21`, `5/21`, `6/21`, `0/21` base) and Game 4 swap (`3 → 1 / 15`). |
 | Training imports (`.venv`) | **Passed** with `numpy==2.5.2` (`requirements-train.txt`): `tools.train`, `tools.ranked`, `tools.stages` and `tools.matchups` all import cleanly. |
 | TypeScript & unit tests | **36 / 36 passed** (`tsc --noEmit` + `tsx --test`). Covers draft turns, all 2,841 replays from both perspectives, role-override persistence across reveal/rewind, visible-only auto-books, prefix prediction & missing-history suppression, causal commitment order, and import fail-closed checks. |

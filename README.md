@@ -1,6 +1,10 @@
 # Last Two
 
-**A Fearless draft room that tells coaches which two bans break a Game 5 plan—and which one extra pairing to practice tonight.**
+[![CI](https://github.com/Waysyou/Last-Two/actions/workflows/ci.yml/badge.svg)](https://github.com/Waysyou/Last-Two/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-69dfbd.svg)
+![Offline Single HTML](https://img.shields.io/badge/runtime-offline%20%C2%B7%20no%20API%20key-2a2d31.svg)
+
+**Not another draft dashboard. A Fearless draft room built around one coaching question: which two bans break your Game 5 plan—and which one extra pairing to practice tonight.**
 
 [Case study](docs/CASE_STUDY.md) · [Method](docs/METHOD.md) · [PyCharm](docs/JETBRAINS.md) · [Verification](docs/VERIFICATION.md) · [中文指南](docs/使用说明.md) · [Credits](THIRD_PARTY.md)
 

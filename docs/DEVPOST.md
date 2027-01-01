@@ -1,6 +1,6 @@
 # Last Two
 
-**A Fearless draft room that shows Cloud9 which two bans break its Game 5 plan—and which one extra practice pairing keeps the draft alive.**
+**Not another draft dashboard—a Fearless draft room that tells coaches which two bans break a Game 5 plan and which one extra practice pairing keeps the draft alive.**
 
 Category 2 · League of Legends · Macro Scouting & Draft Management System
 
@@ -17,7 +17,7 @@ It is Game 5, tied 2–2. Forty champions are locked. Cloud9 needs a jungler and
 - **Five-game Series planner**: Swap an earlier game pick (e.g. Game 4 Wukong → Sejuani) and compare coverage on the exact subset of legal ban pairs shared by both branches; reserve a Game 5 pair across all 50 slots via rectangular Hungarian matching.
 - **Teams & Matchups scouting**: Separate pre-series team tendencies (with small-sample shift checks like FlyQuest Neeko 1/30 vs. 3/7), patch-aware pro lane matchups, and an independent EUW Master+ ranked dataset—plus opt-in OP.GG lookup links that never bundle scraped pages.
 - **Stage-aware win-rate preview**: Inspect calibrated probability updates as picks arrive (previews never alter the draft), with explicit sample sizes and a separate warning for Game 5.
-- **Exportable Brief & Library**: Type notes, print one-page A4 PDFs, export Markdown, keep 24 local snapshots and exchange JSON worksheets offline.
+- **Exportable Brief & Library**: Type notes, print one-page A4 PDFs, export Markdown, keep 24 local snapshots and exchange JSON worksheets offline—including an optional local converter (`tools/grid_import.py`) for user-supplied GRID LoL series feeds (zero GRID data bundled or redistributed).
 
 ## Evidence & honesty
 
