@@ -114,115 +114,208 @@ details summary:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
 .metricTable tr>:first-child{text-align:left;font-family:var(--font)}
 .modelReveal{min-height:34px}
 
-/* Zero-click live Coach Console home screen. */
-.consoleHome{max-width:1480px;margin:14px auto 0}
-.consoleHeader{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.consoleHeader h1{margin:2px 0 4px}
+/* Calm, low-noise Coach Console home screen (borderless surfaces + hairline rhythm). */
+.consoleHome{max-width:1280px;margin:20px auto 0;display:flex;flex-direction:column;gap:20px}
+.consoleHeader{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.consoleMeta{display:block;font-size:12px;color:var(--muted);font-weight:500;letter-spacing:.2px;margin-bottom:4px}
+.consoleHeader h1{font-size:clamp(26px,2.4vw,34px);font-weight:650;letter-spacing:-.9px;gap:14px;margin:0}
+.consoleHeader h1 span{color:var(--muted);font:500 .78em/1 var(--numbers);letter-spacing:-.5px}
+.consoleHeader p{font-size:13px;margin-top:6px}
 .consoleActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.kpiStrip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:12px}
-.kpiCard{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--panel);border:1px solid var(--edge);border-radius:6px;padding:11px 14px;text-align:left;transition:background .15s,border-color .15s}
-.kpiCard:hover{background:var(--shade);border-color:var(--edge2)}
-.kpiCard small{font-size:12px;color:var(--muted);font-weight:550}
-.kpiCard strong{font-size:21px;line-height:1.15;font-weight:600;color:var(--text);letter-spacing:-.5px}
-.kpiCard strong span{font-size:14px;font-weight:500;color:var(--muted)}
-.kpiCard .mint,.kpiSub .mint{color:var(--mint)}
-.kpiSub{font-size:12px;color:var(--dim);line-height:1.35}
-.consoleGrid{grid-template-columns:minmax(0,1.08fr) minmax(0,1.12fr) minmax(270px,.92fr);margin-top:16px;gap:16px}
-.consoleHome .consolePanel{padding:16px 18px;gap:12px;display:flex;flex-direction:column}
-.consoleHead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-.consoleHead h2{font-size:16px;font-weight:600;margin:0}
-.consoleHead p{font-size:12px;margin-top:3px}
-.consoleHead .link{font-size:12px;white-space:nowrap;color:var(--mint);gap:6px}
-.miniHeat{display:grid;grid-template-columns:76px repeat(7,minmax(0,1fr));gap:3px;align-items:center}
-.miniCorner,.miniHead,.miniSide,.miniSelf,.miniCell{display:flex;align-items:center;justify-content:center}
-.miniCorner{color:var(--dim)}
-.miniHead .portrait{width:26px;height:26px;border-radius:4px}
-.miniRow{display:contents}
-.miniSide{justify-content:flex-end;padding-right:6px;font-size:11px;color:var(--muted);font-weight:550}
-.miniSide span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.miniSelf{color:var(--dim);font-size:13px;height:28px}
-.miniCell{height:28px;border-radius:3px;font-size:12px;font-weight:700;font-family:var(--numbers);background:var(--deep);color:var(--muted);border:1px solid transparent;transition:transform .1s,border-color .15s}
-.miniCell:hover{border-color:var(--text);transform:scale(1.06);z-index:1}
-.miniCell.safe{background:rgba(105,223,189,.18);color:var(--mint)}
-.miniCell.risk{background:var(--hover);color:var(--text)}
-.miniCell.broken{background:var(--deep);color:var(--dim)}
-.miniLegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
-.miniLegend span{display:inline-flex;align-items:center;gap:6px}
-.miniLegend i{width:9px;height:9px;border-radius:2px;display:inline-block}
-.miniLegend i.safe{background:var(--mint)}
-.miniLegend i.risk{background:#7e8287}
-.miniLegend i.broken{background:var(--deep);border:1px solid var(--edge2)}
-.wipeoutBox{background:var(--deep);border-radius:5px;padding:12px;display:flex;flex-direction:column;gap:8px;margin-top:auto}
-.wipeoutBox b{font-size:12px;color:var(--muted);font-weight:600}
-.wipeChip{background:var(--panel);border:1px solid var(--edge2);color:var(--text);font-size:12px;font-weight:550;padding:5px 10px;border-radius:4px}
-.wipeChip:hover{border-color:var(--mint);color:var(--mint)}
-.consoleBoardStrip{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--deep);padding:10px 12px;border-radius:5px}
+.subtleBtn{background:transparent;color:var(--muted);padding:0 12px}
+.subtleBtn:hover:not(:disabled){background:var(--shade);color:var(--text)}
+
+/* One unified 4-column metric bar (no floating bordered cards, zero orphan rows). */
+.consoleSummary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:hidden}
+.summaryStat{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;padding:18px 22px;text-align:left;position:relative;border-radius:0;background:transparent;border-right:1px solid var(--edge);transition:background .15s}
+.summaryStat:last-child{border-right:0}
+.summaryStat:hover{background:var(--shade)}
+.statLabel{font-size:12px;color:var(--muted);font-weight:500}
+.summaryStat strong{font-size:24px;line-height:1.15;font-weight:650;letter-spacing:-.6px;color:var(--text)}
+.summaryStat strong.statPair{font-size:19px;letter-spacing:-.3px}
+.summaryStat strong small{font-size:14px;font-weight:500;color:var(--muted);margin-left:1px}
+.summaryStat .isMint,.statNote .isMint{color:var(--mint)}
+.statNote{font-size:12px;color:var(--dim);line-height:1.35}
+.statBar{width:100%;height:3px;background:var(--deep);border-radius:2px;margin-top:auto;display:block;overflow:hidden}
+.summaryStat .statNote+.statBar{margin-top:8px}
+.statBar i{display:block;height:100%;background:var(--muted);border-radius:2px}
+.statBar i.isMint{background:var(--mint)}
+
+/* Asymmetric primary workspace: dominant interactive check + calm threat rail. */
+.consoleMainGrid{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(330px,1fr);gap:20px;align-items:stretch}
+.consoleSurface{padding:24px 26px;display:flex;flex-direction:column;gap:18px}
+.surfaceTop,.surfaceHead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.surfaceTop h2,.surfaceHead h2{font-size:18px;font-weight:650;letter-spacing:-.3px;margin:0}
+.surfaceHead h2{font-size:16px}
+.surfaceHead p{font-size:12px;margin-top:4px}
+.surfaceHead .link{font-size:12px;white-space:nowrap;color:var(--muted);gap:5px;padding-top:2px}
+.surfaceHead .link:hover{color:var(--mint)}
+.contextPill{display:inline-flex;align-items:center;font-size:11px;font-weight:550;color:var(--muted);margin-bottom:6px;letter-spacing:.15px}
+
+/* Compact pick + ban context bar separated by tonal wash, not nested borders. */
+.draftStrip{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--deep);padding:10px 14px;border-radius:6px}
 .miniTeam{display:flex;align-items:center;gap:8px}
 .miniTeam small{font:600 11px var(--numbers);color:var(--muted)}
 .miniTeam>div{display:flex;gap:4px}
-.miniTeam .portrait{width:28px;height:28px;border-radius:4px}
-.vsIcon{color:var(--dim)}
-.consoleHome .practiceMain{gap:12px;justify-content:flex-start}
-.consoleHome .practiceResult{gap:10px}
-.consoleHome .practiceResult h2{font-size:19px}
-.consoleHome .pickDuo{--face:68px;gap:48px}
-.consoleHome .bigPick b{font-size:13px;margin:6px auto 1px}
-.consoleHome .practiceAction{gap:8px}
-.consoleHome .practiceAction p{font-size:12px}
-.consoleHome .practiceAction .btn{height:36px;min-width:200px;font-size:13px;gap:10px}
-.compactPrepared{gap:8px;margin:2px 0 0;border-top:1px solid var(--edge);padding-top:10px}
-.compactPrepared .smallDuo .portrait{width:28px;height:28px}
-.compactPrepared b{font-size:13px}
-.compactPrepared small{font-size:11px;margin-top:1px}
-.consoleFooterRow{padding-top:6px;gap:8px;align-items:center;flex-wrap:wrap}
-.tinyNote{font-size:12px}
-.shiftList{display:flex;flex-direction:column;gap:8px}
-.shiftItem{display:flex;align-items:center;gap:10px;background:var(--deep);padding:8px 10px;border-radius:5px;text-align:left;border:1px solid transparent}
-.shiftItem:hover{border-color:var(--edge2);background:var(--shade)}
-.shiftItem .portrait{width:34px;height:34px;border-radius:4px;flex:none}
-.shiftMeta{display:flex;flex-direction:column;gap:2px;min-width:0}
-.shiftMeta b{font-size:13px;color:var(--text)}
-.shiftMeta small{font-size:11px;color:var(--muted)}
-.shiftDelta{margin-left:auto;font-size:13px;font-weight:600;white-space:nowrap}
+.miniTeam .portrait{width:24px;height:24px;border-radius:4px}
+.stripDivider{width:1px;height:18px;background:var(--edge2)}
+.consoleHome .practiceBans{justify-content:flex-start;gap:10px;font-size:12px}
+.consoleHome .miniBan{gap:6px;font-weight:550}
+.consoleHome .miniBan i{width:22px}
+.consoleHome .miniBan svg{left:1px;top:1px;width:20px;height:20px}
+
+.consoleHome .practiceMain{gap:16px;justify-content:flex-start}
+.consoleHome .practiceResult{gap:14px;padding:2px 0}
+.consoleHome .pickDuo{--face:78px;gap:52px}
+.consoleHome .bigPick b{font-size:14px;margin:9px auto 2px}
+.consoleHome .duoPlus{left:calc(50% - 9px);top:calc(var(--face) / 2 - 9px)}
+
+/* Inline coverage gain bar (appears on step === 2). */
+.gainInline{width:100%;display:flex;align-items:center;gap:16px;background:var(--deep);padding:10px 14px;border-radius:6px;flex-wrap:wrap}
+.consoleHome .caseNumber{font-size:28px;margin:0;gap:10px;flex:none}
+.consoleHome .caseNumber small{font-size:14px}
+.gainDetails{flex:1;min-width:160px;display:flex;flex-direction:column;gap:6px}
+.compactTicks{margin:0;gap:3px}
+.compactTicks i{height:10px;border-radius:2px}
+.consoleHome .tinyNote{font-size:12px;margin:0}
+
+/* Single dominant primary action row. */
+.consoleActionRow{flex-direction:row;justify-content:space-between;align-items:center;text-align:left;gap:16px;flex-wrap:wrap;padding:2px 0}
+.consoleActionRow p{font-size:13px;color:var(--muted);flex:1;min-width:180px}
+.consoleHome .practiceAction .btn{height:38px;min-width:0;padding:0 18px;font-size:13px;gap:10px;white-space:nowrap}
+.consoleActionRow .alternative{font-size:12px;color:var(--muted);gap:4px}
+.consoleActionRow .alternative:hover{color:var(--mint)}
+
+/* Hairline prepared-pairs ledger (zero nested card borders). */
+.prepLedger{display:flex;flex-direction:column;border-top:1px solid var(--edge);margin-top:auto}
+.prepRow{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--edge)}
+.prepRow:last-child{border-bottom:0;padding-bottom:0}
+.prepRow .smallDuo{gap:3px;flex:none}
+.prepRow .smallDuo .portrait{width:26px;height:26px;border-radius:4px}
+.prepRow b{font-size:13px;font-weight:580;color:var(--text)}
+.prepStatus{margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--mint);white-space:nowrap}
+.prepRow.isOut .smallDuo{filter:grayscale(1);opacity:.48}
+.prepRow.isOut b,.prepRow.isOut .prepStatus{color:var(--muted)}
+
+/* Right column: wipeouts first, then quiet 21-cell upper-triangle map. */
+.groupMicro{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.2px}
+.wipeList{display:flex;flex-direction:column;gap:4px;padding-bottom:14px;border-bottom:1px solid var(--edge)}
+.wipeList>.groupMicro{margin-bottom:4px}
+.wipeRow{display:flex;align-items:center;gap:10px;padding:8px 10px;margin:0 -10px;border-radius:5px;text-align:left;background:transparent;transition:background .14s}
+.wipeRow:hover{background:var(--shade)}
+.wipeRow .smallDuo{gap:3px;flex:none}
+.wipeRow .smallDuo .portrait{width:24px;height:24px;border-radius:4px}
+.wipeRow b{font-size:13px;font-weight:580;color:var(--text)}
+.wipeTag{margin-left:auto;font-size:11px;font-weight:600;color:var(--text);background:var(--deep);padding:2px 8px;border-radius:4px}
+.wipeRow svg{color:var(--dim)}
+
+.triWrap{display:flex;flex-direction:column;gap:12px;margin-top:auto}
+.triHeader{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.triLegend{display:inline-flex;gap:12px;font-size:11px;color:var(--muted);flex-wrap:wrap}
+.triLegend span{display:inline-flex;align-items:center;gap:5px}
+.triLegend i{width:8px;height:8px;border-radius:2px;display:inline-block}
+.triLegend .lgSafe{background:var(--mint)}
+.triLegend .lgRisk{background:#6f7379;border-radius:50%}
+.triLegend .lgOut{background:var(--deep);border:1px solid #9a9ea4}
+
+.triGrid{display:grid;grid-template-columns:92px repeat(6,minmax(0,1fr));gap:4px;align-items:center}
+.triRow{display:contents}
+.triCorner,.triBlank{display:block}
+.triColHead,.triRowHead{display:flex;align-items:center;justify-content:center;gap:6px;transition:opacity .15s}
+.triColHead .portrait{width:26px;height:26px;border-radius:4px;opacity:.82}
+.triColHead.active .portrait{opacity:1;outline:2px solid var(--mint);outline-offset:1px}
+.triRowHead{justify-content:flex-start;padding-right:4px;font-size:12px;color:var(--muted);font-weight:500;overflow:hidden}
+.triRowHead .portrait{width:20px;height:20px;border-radius:3px;flex:none;opacity:.85}
+.triRowHead span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.triRowHead.active{color:var(--text)}
+.triRowHead.active .portrait{opacity:1}
+
+.triCell{height:30px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;font-family:var(--numbers);transition:transform .1s,background .12s,border-color .12s}
+.triCell:hover,.triCell:focus-visible{transform:scale(1.06);z-index:1}
+.triCell.safe{background:rgba(106,219,185,.16);color:var(--mint)}
+.triCell.safe:hover{background:rgba(106,219,185,.28)}
+.triCell.risk{background:#232528;color:var(--muted)}
+.triCell.risk:hover{background:var(--hover)}
+.riskDot{width:5px;height:5px;border-radius:50%;background:#7c8086;display:block}
+.triCell.broken{background:var(--deep);border:1px solid #8a8e94;color:var(--text)}
+.triCell.broken:hover{background:var(--shade);border-color:var(--text)}
+.triReadout{font-size:12px;color:var(--muted);min-height:18px;padding-top:2px}
+.triReadout b{color:var(--text);font-weight:580}
+
+/* Quiet bottom band matching Scout dumbbell rhythm + Stripe link list. */
+.consoleLowerGrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,1fr);gap:20px;align-items:stretch}
+.calmShiftList{display:flex;flex-direction:column}
+.calmShiftRow{display:grid;grid-template-columns:minmax(96px,1.15fr) 52px minmax(64px,1.4fr) 46px 66px;align-items:center;gap:12px;padding:11px 8px;margin:0 -8px;border-radius:5px;border-bottom:1px solid var(--edge);text-align:left;background:transparent;transition:background .14s}
+.calmShiftRow:last-child{border-bottom:0}
+.calmShiftRow:hover{background:var(--shade)}
+.calmShiftRow:hover .miniPt.hollow{background:var(--shade)}
+.calmShiftId{display:flex;align-items:center;gap:10px;min-width:0}
+.calmShiftId .portrait{width:28px;height:28px;border-radius:4px;flex:none}
+.calmShiftId b{font-size:13px;font-weight:580;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shiftCounts{font-size:12px;color:var(--muted);text-align:right;white-space:nowrap}
+.miniAxis{height:1px;background:var(--edge2);position:relative;display:block}
+.miniSlope{position:absolute;top:0;height:1.5px;background:var(--mint);opacity:.75}
+.miniPt{position:absolute;top:50%;width:7px;height:7px;border-radius:50%;transform:translate(-50%,-50%)}
+.miniPt.hollow{background:var(--panel);border:1.5px solid var(--muted)}
+.miniPt.solid{background:var(--mint)}
+.shiftDelta{font-size:12px;font-weight:600;text-align:right;white-space:nowrap}
 .shiftDelta.pos{color:var(--mint)}
 .shiftDelta.neg{color:var(--muted)}
-.compactTicks{margin:8px 0}
-.compactTicks i{height:14px}
-.consoleHome .caseNumber{font-size:28px;margin:8px 0 6px;gap:10px}
-.consoleHome .caseNumber small{font-size:14px}
-.plainText{color:var(--text)}
-.consoleQuickLinks{display:flex;flex-direction:column;gap:8px;margin-top:auto}
-.consoleQuickLinks button{display:flex;align-items:center;gap:8px;background:var(--deep);padding:10px 12px;border-radius:5px;font-size:13px;font-weight:550;color:var(--text);text-align:left}
-.consoleQuickLinks button:hover{background:var(--shade);color:var(--mint)}
-.consoleQuickLinks button svg:first-child{color:var(--mint)}
-.consoleQuickLinks button svg:last-child{margin-left:auto;color:var(--dim)}
-@media(max-width:1200px){
-.kpiStrip{grid-template-columns:repeat(3,minmax(0,1fr))}
-.consoleGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.consoleGrid .practiceSide{grid-column:1 / -1}
+
+.calmLinkList{display:flex;flex-direction:column}
+.calmLinkRow{display:flex;align-items:center;gap:12px;padding:12px 8px;margin:0 -8px;border-radius:5px;border-bottom:1px solid var(--edge);text-align:left;background:transparent;transition:background .14s}
+.calmLinkRow:last-child{border-bottom:0}
+.calmLinkRow:hover{background:var(--shade)}
+.calmLinkRow .linkIcon{color:var(--muted);flex:none}
+.calmLinkRow:hover .linkIcon{color:var(--mint)}
+.calmLinkRow>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.calmLinkRow b{font-size:13px;font-weight:580;color:var(--text)}
+.calmLinkRow small{font-size:12px;color:var(--muted)}
+.calmLinkRow>svg:last-child{margin-left:auto;color:var(--dim)}
+
+/* Responsive breakpoints: clean 4 -> 2x2 -> 1x4 metrics, never 3+2 orphans. */
+@media(max-width:1060px){
+.consoleMainGrid,.consoleLowerGrid{grid-template-columns:1fr}
+.consoleSummary{grid-template-columns:repeat(2,minmax(0,1fr))}
+.summaryStat:nth-child(2){border-right:0}
+.summaryStat:nth-child(1),.summaryStat:nth-child(2){border-bottom:1px solid var(--edge)}
 }
 @media(max-width:860px){
-.kpiStrip{grid-template-columns:repeat(2,minmax(0,1fr))}
-.consoleGrid{grid-template-columns:1fr}
-.consoleHome{max-width:655px}
+.consoleHome{max-width:680px;margin-top:16px}
+.consoleSurface{padding:20px}
 }
 @media(max-width:610px){
-.kpiStrip{grid-template-columns:1fr 1fr;gap:8px}
-.kpiCard{padding:11px 12px}
-.kpiCard strong{font-size:17px}
-.consoleHome .consolePanel{padding:16px}
-.miniHeat{grid-template-columns:68px repeat(7,minmax(0,1fr))}
-.miniSide{font-size:10px;padding-right:4px}
-.miniCell{height:24px;font-size:11px}
-.miniHead .portrait{width:22px;height:22px}
-.consoleBoardStrip{gap:8px;padding:8px}
-.miniTeam .portrait{width:24px;height:24px}
+.consoleHome{gap:16px}
+.consoleHeader h1{font-size:24px}
+.consoleActions{width:100%}
+.consoleActions .btn{flex:1;justify-content:center;padding:0 10px;font-size:12px}
+.summaryStat{padding:14px 16px}
+.summaryStat strong{font-size:20px}
+.summaryStat strong.statPair{font-size:16px}
+.consoleHome .pickDuo{--face:74px;gap:42px}
+.consoleActionRow{flex-direction:column;align-items:stretch}
+.consoleActionRow .btn{width:100%;justify-content:center}
+.prepRow{flex-wrap:wrap;gap:8px}
+.prepStatus{margin-left:0;width:100%;padding-left:55px}
+.triGrid{grid-template-columns:72px repeat(6,minmax(0,1fr));gap:3px}
+.triRowHead{font-size:11px;gap:4px}
+.triRowHead .portrait{width:16px;height:16px}
+.triColHead .portrait{width:22px;height:22px}
+.triCell{height:26px}
+.calmShiftRow{grid-template-columns:minmax(96px,1.25fr) auto minmax(44px,1fr) auto 58px;gap:8px}
+}
+@media(max-width:460px){
+.calmShiftRow{grid-template-columns:minmax(92px,1fr) auto 60px;gap:10px}
+.calmShiftRow .shiftCounts,.calmShiftRow .miniAxis,.shiftLegend{display:none}
 }
 @media(max-width:390px){
-.kpiStrip{grid-template-columns:1fr}
-.consoleActions{width:100%}
-.consoleActions .btn{flex:1;justify-content:center;font-size:12px;padding:0 8px}
-.miniHeat{grid-template-columns:62px repeat(7,minmax(0,1fr))}
+.consoleSummary{grid-template-columns:1fr}
+.summaryStat{border-right:0;border-bottom:1px solid var(--edge)}
+.summaryStat:last-child{border-bottom:0}
+.triGrid{grid-template-columns:62px repeat(6,minmax(0,1fr))}
+.triRowHead .portrait{display:none}
+.draftStrip{gap:8px;padding:8px 10px}
+.stripDivider{display:none}
 }
 
 @media(max-height:820px) and (min-width:861px){

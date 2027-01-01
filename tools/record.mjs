@@ -158,7 +158,7 @@ try {
     })
   } else start = Date.now()
   await capture('01-open')
-  await move(1.6, '.practiceIntro h1')
+  await move(1.6, '.consoleHeader h1')
   await click(2.65, id('take-swain'))
   await capture('01a-no-pair')
   await click(4.25, id('full-board'))
