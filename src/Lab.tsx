@@ -42,7 +42,7 @@ function Heatmap({ run, value, choose }: { run: Run; value?: Pair; choose: (x: P
       <div className="heatScroll">
         <div
           className="heat"
-          style={{ '--n': ids.length, '--heatmin': ids.length * 36 + 108 + 'px' } as CSSProperties}
+          style={{ '--n': ids.length, '--heatmin': ids.length * 36 + 124 + 'px' } as CSSProperties}
         >
           <div className="axisTitle">
             <Ban size={14} />
@@ -346,7 +346,7 @@ function Replies({ pair, run, choose }: { pair: Pair; run: Run; choose: (p: Pair
           {survivors.map((p) => (
             <PairView key={keyOf(p)} small pair={p} />
           ))}
-          {!survivors.length && <span className="noneLeft">{t('当前无可用组合', 'No listed response')}</span>}
+          {!survivors.length && <span className="noneLeft">{t('当前无可用组合', 'No prepared pair left')}</span>}
         </div>
       </div>
       <RivalBans />
@@ -767,7 +767,7 @@ export function Lab() {
               : t('第 12 手局面 · 保留我方二轮禁用', 'After the first six picks. Your second-round bans stay in place.')}
           </p>
         </div>
-        <div className="labControls">{canGuide(s)&&<button className="btn" onClick={()=>go('practice')}>{t('示例推演','Guided example')}</button>}
+        <div className="labControls">{canGuide(s)&&<button className="btn" onClick={()=>go('practice')}>{t('快速演示','Quick walkthrough')}</button>}
           <div className="control">
             <span>{t('我方顺序', 'Pick order')}</span>
             <TeamToggle
@@ -779,7 +779,7 @@ export function Lab() {
             />
           </div>
           <div className="control">
-            <span>{t('对手抢选', 'Picks they can take')}</span>
+            <span>{t('对手抢选', 'Rival denials')}</span>
             <div className="seg">
               {([0, 1, 2] as const).map((v) => (
                 <button
@@ -949,7 +949,7 @@ export function Lab() {
           <p className="hint">
             {t(
               '同位置出场和同局搭配次数。清单为训练假设。',
-              'Games played in these roles and together. Edit a pair to keep this list.',
+              'Prior games in role / together. Edit to save custom pairs.',
             )}
           </p>
         </section>
@@ -1012,7 +1012,7 @@ export function Lab() {
                 )
               : t(
                   '按新增保底数排序。点开数字查看每种禁法。',
-                  'Ranked by additional cases covered. Select a count to see the bans.',
+                  'Ranked by extra cases covered. Click a score (e.g. 5 → 13) to inspect the bans.',
                 )}
           </p>
         </section>

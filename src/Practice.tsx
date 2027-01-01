@@ -72,7 +72,7 @@ export function Practice(){
  </div>
  </section>
  <aside className="panel practiceSide">
- {!useNew?<><h2>{t('C9 的训练清单','Practice pairs')}</h2><p className="muted">{t('用于这次推演的示例组合。','Examples for this exercise.')}</p>
+ {!useNew?<><h2>{t('C9 的训练清单','Practice pairs')}</h2><p className="muted">{t('可编辑的场景组合。','Editable scenario pairs.')}</p>
  <div className="prepared">
  {run.live.map(p=>{
  const lost=p.find(id=>blocked.includes(id))||((step&&p.includes(denial))?denial:null)

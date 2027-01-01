@@ -603,7 +603,7 @@ small {
 }
 .toast {
   position: fixed;
-  bottom: 25px;
+  bottom: 84px;
   left: 50%;
   transform: translateX(-50%);
   max-width: min(90%, 680px);

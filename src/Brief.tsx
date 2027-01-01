@@ -81,10 +81,10 @@ export function Brief() {
       label(v.i),
       teams[team],
       ...v.sides[team].map((x) => (x ? name(x.id) : '—')),
-      v.live.length + ' / ' + lines.length,
+      team === 0 ? v.live.length + ' / ' + lines.length : '—',
     ]),
   )
-  const headings = [t('局次', 'Game'), t('队伍', 'Team'), ...ROLES.map(role), t('开局可用', 'Entering')]
+  const headings = [t('局次', 'Game'), t('队伍', 'Team'), ...ROLES.map(role), t('我方可用', 'Our pairs left')]
   const banned = t('两禁后', 'After bans') + ' ' + run.open + ' / ' + run.total
   const safe = t('抢选保底', 'Covered') + ' ' + run.safe + ' / ' + run.total
   const impact = t('两禁无解', 'Broken') + ' ' + run.failed.length + ' / ' + run.total
@@ -229,6 +229,16 @@ export function Brief() {
             </div>
           </div>
           <p>{explain}</p>
+          {g.actions.length >= 12 && run.open === 0 && traceInfo.live.length === 0 && (
+            <p>
+              <strong>
+                {t(
+                  '提示：本局目标位置可能已选定。打印给队员前请切到待准备的目标局（例如 G5）。',
+                  'Note: These roles may already be filled in this game. Switch to the target game (e.g. G5) before sharing.',
+                )}
+              </strong>
+            </p>
+          )}
         </div>
         <div className="paperSection">
           <h2>

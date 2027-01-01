@@ -130,7 +130,7 @@
 }
 .heat {
   display: grid;
-  grid-template-columns: 108px repeat(var(--n), minmax(0, 1fr));
+  grid-template-columns: 124px repeat(var(--n), minmax(0, 1fr));
   min-width: var(--heatmin);
   gap: 4px;
   align-items: stretch;

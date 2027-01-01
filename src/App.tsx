@@ -273,7 +273,12 @@ function App() {
             >
               {t('EN', '中文')}
             </button>
-            <button className="btn" onClick={() => open('library')}>
+            <button
+              className="btn"
+              aria-label={t('方案库', 'Library')}
+              title={t('方案库', 'Library')}
+              onClick={() => open('library')}
+            >
               <FolderOpen size={16} />
               <span>{t('方案库', 'Library')}</span>
             </button>
