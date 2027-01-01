@@ -863,15 +863,13 @@ function Rules() {
           {metadata.games} / {metadata.inputGames} {t('局，最后一局', 'games · last record')}{' '}
           {metadata.latest}.
         </p>
-        <p>
+        <p className="guideLinks">
           <a href={metadata.url} target="_blank" rel="noreferrer">
             ChainCC dataset ↗
           </a>
-          　
           <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
             CC BY 4.0 ↗
           </a>
-          　
           <a href="https://developer.riotgames.com/docs/lol#data-dragon" target="_blank" rel="noreferrer">
             Data Dragon ↗
           </a>
