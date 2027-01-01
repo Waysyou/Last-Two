@@ -1,0 +1,1549 @@
+@media (max-width: 1365px) {
+  :root {
+    --pad: 16px;
+    --gap: 12px;
+  }
+  .shell {
+    width: 95%;
+  }
+  .bar {
+    gap: 16px;
+  }
+  .nav button {
+    padding: 0 12px;
+  }
+  .nav {
+    gap: 0;
+  }
+  .wing {
+    padding-inline: 12px;
+  }
+  .wingHead {
+    margin-inline: -12px;
+  }
+  .wingHead {
+    min-height: 72px;
+    padding-inline: 16px;
+  }
+  .squad {
+    gap: 8px;
+  }
+  .teamCode {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+  .slotDetail,
+  .pickSlot,
+  .openSlot {
+    gap: 8px;
+  }
+  .pickSlot {
+    padding-inline: 8px;
+  }
+  .pickName b {
+    font-size: 14px;
+  }
+  .planCell {
+    gap: 8px;
+    padding-inline: 8px;
+  }
+  .planCell > span:not(.portrait) {
+    font-size: 12px;
+  }
+  .gameLabel,
+  .planCell,
+  .carry {
+    min-height: 65px;
+  }
+  .labGrid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+  .scoutColumns {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  }
+  .seg button {
+    padding: 0 12px;
+  }
+  .stripTitle {
+    gap: 12px;
+  }
+  .turnHead {
+    gap: 12px;
+  }
+}
+@media (max-width: 1200px) {
+  :root {
+    --gap: 12px;
+    --pad: 16px;
+  }
+  .shell {
+    width: 96%;
+  }
+  .bar {
+    height: 62px;
+    gap: 16px;
+  }
+  .brand strong {
+    font-size: 20px;
+  }
+  .brand svg {
+    width: 29px;
+  }
+  .nav button {
+    font-size: 13px;
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .headTools {
+    gap: 8px;
+  }
+  .headTools .btn {
+    padding: 0 12px;
+  }
+  .strip {
+    min-height: 65px;
+    padding-block: 12px;
+  }
+  .stripTitle {
+    gap: 8px;
+  }
+  .typeBadge {
+    display: none;
+  }
+  .gamebar button {
+    padding: 0 8px;
+    min-width: 44px;
+    height: 30px;
+  }
+  .draftGrid {
+    grid-template-columns: 1fr 2.18fr 1fr;
+    height: clamp(465px, 100dvh - 333px, 675px);
+  }
+  .wing {
+    padding: 0 12px 12px;
+  }
+  .wingHead {
+    margin-inline: -12px;
+    min-height: 68px;
+    padding-inline: 12px;
+  }
+  .picks {
+    gap: 8px;
+  }
+  .pickSlot {
+    padding: 8px 8px;
+    gap: 8px;
+  }
+  .slotDetail,
+  .openSlot {
+    gap: 8px;
+  }
+  .pinLane {
+    padding: 3px;
+  }
+  .banSlots {
+    gap: 4px;
+  }
+  .wingBans {
+    padding-top: 12px;
+  }
+  .squad {
+    gap: 8px;
+  }
+  .squad span {
+    font-size: 11px;
+  }
+  .turnCount {
+    font-size: 30px;
+    padding-right: 12px;
+  }
+  .turnText h1 {
+    font-size: 19px;
+  }
+  .turnHead {
+    min-height: 68px;
+    padding-block: 12px;
+  }
+  .filterLine {
+    padding-top: 12px;
+  }
+  .roles button {
+    width: 29px;
+  }
+  .roles button:first-child {
+    width: 35px;
+  }
+  .champGrid {
+    gap: 12px 8px;
+    grid-template-columns: repeat(auto-fill, minmax(54px, 1fr));
+  }
+  .commitBar {
+    gap: 8px;
+  }
+  .btn.commit {
+    min-width: 112px;
+    padding: 0 12px;
+  }
+  .chosen b {
+    font-size: 13px;
+  }
+  .chosen small {
+    font-size: 11px;
+  }
+  .timeline {
+    padding: 12px;
+    gap: 16px;
+  }
+  .timeActions {
+    padding-right: 12px;
+  }
+  .timelineScroll {
+    gap: 12px;
+  }
+  .phaseSteps {
+    gap: 4px;
+  }
+  .timeStep {
+    height: 3.38vw;
+  }
+  .coverage {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(275px, 1.2fr);
+  }
+  .heat {
+    gap: 4px;
+    grid-template-columns: 94px repeat(var(--n), minmax(0, 1fr));
+  }
+  .heatH > span {
+    font-size: 11px;
+  }
+  .heatCell {
+    gap: 4px;
+  }
+  .heat .portrait {
+    width: 28px;
+  }
+  .metric strong {
+    font-size: 30px;
+  }
+  .testTabs {
+    gap: 12px;
+  }
+  .profileFaces {
+    gap: 8px;
+  }
+  .lockIcons {
+    gap: 4px;
+  }
+  .lockIcons .portrait {
+    width: 28px;
+  }
+  .labControls {
+    gap: 16px;
+  }
+  .control {
+    gap: 8px;
+  }
+}
+@media (max-width: 1050px) {
+  .nav button {
+    padding-inline: 12px;
+  }
+  .nav svg {
+    display: none;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .headTools .btn:not(.primary) span {
+    display: none;
+  }
+  .gamebar {
+    position: static;
+    transform: none;
+  }
+  .stripTitle,
+  .stripR {
+    flex: none;
+  }
+  .stripR {
+    margin-left: 0;
+  }
+  .strip {
+    gap: 8px;
+  }
+  .pickSlot .slotNumber {
+    display: none;
+  }
+  .squad .teamCode {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+  .turnText small {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+  .turnText h1 {
+    font-size: 17px;
+  }
+  .turnCount {
+    font-size: 26px;
+  }
+  .turnHead {
+    gap: 12px;
+  }
+  .replayButtons .btn {
+    padding: 0 8px;
+  }
+  .replayButtons .btn svg {
+    display: none;
+  }
+  .roles button {
+    width: 27px;
+  }
+  .roles {
+    gap: 1px;
+  }
+  .filterLine {
+    gap: 8px;
+  }
+  .wingHead .liveDot {
+    display: none;
+  }
+  .pickSlot {
+    gap: 4px;
+  }
+  .pinLane svg {
+    width: 16px;
+  }
+  .labGrid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  }
+  .coverage {
+    grid-template-columns: repeat(3, 1fr) minmax(235px, 1.6fr);
+  }
+  .quickWin,
+  .metric {
+    padding: 12px;
+  }
+  .metric > div {
+    display: block;
+  }
+  .metric > div > span {
+    font-size: 12px;
+    max-width: none;
+  }
+  .metric strong {
+    display: block;
+    margin-top: 4px;
+  }
+  .quickWin .portrait {
+    display: none;
+  }
+  .labControls {
+    flex-wrap: wrap;
+  }
+  .planHead,
+  .gameLine {
+    gap: 8px;
+    grid-template-columns: 58px repeat(5, minmax(0, 1fr)) 79px;
+  }
+  .depthIcons .portrait,
+  .lockIcons .portrait {
+    width: 25px;
+  }
+  .scoutColumns {
+    grid-template-columns: 1fr;
+  }
+  .profileFaces .portrait {
+    width: 39px;
+  }
+  .profileFaces {
+    gap: 12px;
+  }
+  .scoutFilter .select {
+    flex: 1 1 25%;
+  }
+  .macroStat {
+    gap: 3px 8px;
+  }
+  .macroStat > b {
+    font-size: 30px;
+  }
+}
+@media (max-height: 805px) and (min-width: 901px) {
+  :root {
+    --gap: 12px;
+  }
+  .bar {
+    height: 56px;
+  }
+  .strip {
+    min-height: 59px;
+    padding-block: 12px;
+  }
+  .draftGrid {
+    height: clamp(420px, 100dvh - 288px, 545px);
+  }
+  .wingHead {
+    min-height: 60px;
+  }
+  .squad h2 {
+    font-size: 17px;
+  }
+  .squad span {
+    margin-top: 1px;
+  }
+  .wing {
+    padding-bottom: 12px;
+  }
+  .teamCode {
+    width: 38px;
+    height: 38px;
+    font-size: 17px;
+  }
+  .wingBans {
+    padding-top: 8px;
+  }
+  .banHeading {
+    margin-bottom: 4px;
+  }
+  .banSlot {
+    max-width: 43px;
+  }
+  .picks {
+    gap: 8px;
+  }
+  .pickSlot {
+    padding-block: 4px;
+  }
+  .turnHead {
+    min-height: 62px;
+    padding-block: 12px;
+  }
+  .turnCount {
+    font-size: 29px;
+  }
+  .turnText h1 {
+    font-size: 19px;
+  }
+  .filterLine {
+    padding-top: 12px;
+  }
+  .sortRow {
+    padding-block: 4px;
+  }
+  .commitBar {
+    padding-block: 8px;
+    min-height: 59px;
+  }
+  .emptySelect,
+  .commitBar .portrait {
+    width: 36px;
+  }
+  .btn.commit {
+    height: 37px;
+  }
+  .timeline {
+    padding-block: 8px;
+  }
+  .timeStep {
+    height: clamp(32px, 3vw, 41px);
+  }
+  .groupLabel {
+    margin-bottom: 4px;
+  }
+  .insightBar {
+    padding: 8px 16px;
+  }
+  .insightBar p {
+    margin-top: 0;
+  }
+  .footer {
+    padding-block: 16px;
+  }
+  .champGrid {
+    grid-template-columns: repeat(auto-fill, minmax(57px, 1fr));
+    row-gap: 8px;
+  }
+  .pageTitle {
+    padding: 1px;
+  }
+  .pageTitle h1 {
+    font-size: 23px;
+  }
+  .pageTitle p {
+    margin-top: 3px;
+    font-size: 12px;
+  }
+  .coverage > * {
+    padding-block: 12px;
+  }
+  .heatCell,
+  .heatSelf {
+    height: 32px;
+  }
+  .heat .portrait {
+    width: 27px;
+  }
+  .heat {
+    gap: 4px;
+  }
+  .heatBlock {
+    gap: 8px;
+  }
+  .sectionHead {
+    margin-bottom: 12px;
+  }
+  .block {
+    padding-block: 16px;
+  }
+  .replyBody {
+    gap: 12px;
+  }
+  .gameLabel,
+  .planCell,
+  .carry {
+    min-height: 59px;
+  }
+  .gameLine {
+    padding: 4px 0;
+  }
+}
+@media (max-width: 900px) {
+  .shell {
+    width: calc(100% - 30px);
+  }
+  .bar {
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 0;
+    padding-top: 12px;
+  }
+  .nav {
+    height: 48px;
+    order: 3;
+    flex-basis: 100%;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+  .nav button {
+    flex: 1;
+  }
+  .nav svg {
+    display: inline-flex;
+  }
+  .headTools .btn:not(.primary) span {
+    display: inline;
+  }
+  .strip {
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    padding-block: 12px;
+  }
+  .stripTitle {
+    flex: 1;
+  }
+  .stripR {
+    gap: 8px;
+  }
+  .gamebar {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 8px;
+  }
+  .gamebar button {
+    flex: 1;
+    min-width: 40px;
+  }
+  .typeBadge {
+    display: inline-flex;
+  }
+  .draftGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    height: auto;
+  }
+  .pool,
+  .endDraft {
+    grid-column: 1/-1;
+    grid-row: 2;
+    min-height: 485px;
+    height: min(62dvh, 628px);
+  }
+  .endDraft {
+    min-height: 305px;
+    height: auto;
+  }
+  .wingHead {
+    min-height: 54px;
+  }
+  .squad .teamCode {
+    width: 35px;
+    height: 35px;
+  }
+  .squad h2 {
+    font-size: 16px;
+  }
+  .squad span {
+    margin-top: 0;
+  }
+  .wing {
+    height: 320px;
+  }
+  .pickSlot {
+    padding: 2px 12px;
+    gap: 12px;
+  }
+  .pickSlot .slotNumber {
+    display: inline-block;
+  }
+  .pickName {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+  .pickName b {
+    font-size: 13px;
+  }
+  .slotDetail .portrait,
+  .ghostIcon {
+    border-radius: 4px;
+  }
+  .openSlot {
+    font-size: 12px;
+  }
+  .ghostIcon > span {
+    width: 11px;
+    height: 11px;
+  }
+  .picks {
+    gap: 4px;
+  }
+  .wingBans {
+    padding-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .banHeading {
+    flex-direction: column;
+    gap: 1px;
+    margin: 0;
+    font-size: 9px;
+  }
+  .banSlots {
+    flex: 1;
+  }
+  .banSlot {
+    max-width: 34px;
+    border-radius: 4px;
+  }
+  .turnHead {
+    min-height: 63px;
+  }
+  .turnText h1 {
+    font-size: 19px;
+  }
+  .turnText small {
+    font-size: 11px;
+  }
+  .replayButtons .btn svg {
+    display: inline;
+  }
+  .roles button {
+    width: 31px;
+  }
+  .champGrid {
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 12px 8px;
+  }
+  .timeline {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .timeActions {
+    flex-direction: row;
+    justify-content: space-between;
+    border-right: none;
+    padding: 0;
+  }
+  .timelineScroll {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
+  }
+  .timeStep {
+    height: 41px;
+  }
+  .insightBar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+  }
+  .hintButtons {
+    margin-left: auto;
+  }
+  .labGrid {
+    grid-template-columns: 1fr;
+  }
+  .coverage {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .quickWin {
+    grid-column: 1/-1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .quickWin .portrait {
+    display: block;
+  }
+  .quickWin .row {
+    gap: 16px;
+  }
+  .labControls {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .pageTitle {
+    gap: 12px;
+  }
+  .heatCell,
+  .heatSelf {
+    height: 42px;
+  }
+  .heat .portrait {
+    width: 31px;
+  }
+  .heat {
+    grid-template-columns: 100px repeat(var(--n), minmax(0, 1fr));
+  }
+  .sectionHead {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .sectionHead .planLegend {
+    width: 100%;
+  }
+  .planFoot {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .macroStat {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+  .macroStat > b {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .macroStat > span {
+    font-size: 12px;
+  }
+  .scout .pageTitle {
+    flex-wrap: wrap;
+  }
+  .scout .pageTitle > .row {
+    width: 100%;
+  }
+  .scout .pageTitle .select {
+    flex: 1 0 150px;
+    max-width: none;
+  }
+  .footer {
+    flex-wrap: wrap;
+    padding-bottom: 24px;
+  }
+  .headTools .help {
+    display: inline-flex;
+  }
+}
+@media (max-width: 610px) {
+  :root {
+    --pad: 12px;
+    --gap: 12px;
+    --cut: 6px;
+  }
+  .shell {
+    width: calc(100% - 22px);
+  }
+  .bar {
+    gap: 0;
+  }
+  .brand strong {
+    font-size: 17px;
+  }
+  .brand svg {
+    width: 26px;
+  }
+  .brand {
+    gap: 4px;
+  }
+  .headTools {
+    gap: 8px;
+  }
+  .headTools .btn,
+  .language,
+  .headTools .icon {
+    font-size: 11px;
+    padding-inline: 8px;
+    height: 31px;
+    gap: 4px;
+  }
+  .headTools .btn:not(.primary) span {
+    display: none;
+  }
+  .headTools .help {
+    padding: 0;
+    width: 22px;
+  }
+  .nav {
+    height: 54px;
+    margin-top: 8px;
+    gap: 1px;
+  }
+  .nav button {
+    font-size: 11px;
+    gap: 4px;
+    padding-inline: 0;
+    flex-direction: column;
+    flex: 1;
+  }
+  .strip {
+    gap: 8px;
+    padding-block: 12px;
+  }
+  .stripTitle {
+    gap: 8px;
+    min-width: 0;
+  }
+  .openTape {
+    gap: 3px;
+    font-size: 11px;
+  }
+  .openTape span {
+    max-width: 13ch;
+  }
+  .typeBadge,
+  .stripR > .mono {
+    display: none;
+  }
+  .stripR .under {
+    font-size: 11px;
+  }
+  .matchLabel,
+  .matchLabel b {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .gamebar {
+    gap: 4px;
+  }
+  .gamebar button {
+    font-size: 11px;
+    height: 28px;
+    padding: 0 4px;
+  }
+  .draftGrid {
+    gap: 8px;
+  }
+  .wing {
+    padding: 0 8px 8px;
+    height: 270px;
+  }
+  .wingHead {
+    margin: 0 -8px 3px;
+    min-height: 45px;
+    padding-inline: 8px;
+  }
+  .wingHead .squad .teamCode {
+    width: 27px;
+    height: 27px;
+    font-size: 10px;
+  }
+  .squad {
+    gap: 4px;
+  }
+  .squad h2 {
+    font-size: 13px;
+    letter-spacing: -0.3px;
+  }
+  .squad span,
+  .squad b {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+  .pickSlot {
+    padding: 2px 4px;
+    gap: 3px;
+    border-radius: 4px;
+  }
+  .slotDetail,
+  .openSlot {
+    gap: 4px;
+  }
+  .slotDetail .portrait,
+  .ghostIcon {
+    max-width: 27px;
+  }
+  .slotDetail .portrait {
+    aspect-ratio: 1;
+  }
+  .pickName b {
+    font-size: 11px;
+  }
+  .pickName small,
+  .pickSlot .slotNumber,
+  .banHeading {
+    display: none;
+  }
+  .pinLane {
+    padding: 1px;
+  }
+  .pinLane svg {
+    width: 14px;
+  }
+  .openSlot {
+    font-size: 11px;
+  }
+  .banSlots {
+    gap: 4px;
+  }
+  .banSlot {
+    max-width: 31px;
+  }
+  .banSlot .portrait {
+    border-radius: 4px;
+  }
+  .pool {
+    min-height: 469px;
+    height: 65dvh;
+    max-height: 600px;
+  }
+  .turnHead {
+    gap: 8px;
+    min-height: 57px;
+    padding-block: 8px;
+  }
+  .turnCount {
+    padding-right: 8px;
+    font-size: 26px;
+  }
+  .turnCount span {
+    font-size: 13px;
+  }
+  .turnText h1 {
+    font-size: 16px;
+    gap: 4px;
+  }
+  .turnText small {
+    font-size: 9px;
+    letter-spacing: 0.3px;
+  }
+  .replayButtons .icon {
+    width: 29px;
+    height: 30px;
+  }
+  .replayButtons .btn {
+    height: 30px;
+    font-size: 11px;
+  }
+  .replayButtons .btn svg {
+    display: none;
+  }
+  .filterLine,
+  .paletteFilter {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding-top: 12px;
+  }
+  .filterLine .search,
+  .paletteFilter .search {
+    grid-column: 1/-1;
+    height: 34px;
+  }
+  .filterLine .roles,
+  .paletteFilter .roles {
+    justify-content: space-between;
+  }
+  .roles button {
+    width: auto;
+    flex: 1;
+    height: 26px;
+  }
+  .filterLine .icon {
+    width: 34px;
+    height: 34px;
+  }
+  .paletteFilter .roles {
+    grid-column: 1/-1;
+  }
+  .sortRow {
+    gap: 8px;
+    padding-block: 4px;
+  }
+  .sortRow select,
+  .sortRow .showUsed,
+  .sortRow .countColor {
+    font-size: 11px;
+  }
+  .gridScroll {
+    margin: 0 4px;
+    padding-inline: 8px 3px;
+  }
+  .champGrid {
+    grid-template-columns: repeat(auto-fill, minmax(49px, 1fr));
+    gap: 8px 8px;
+  }
+  .tileLabel {
+    font-size: 10px;
+  }
+  .champTile {
+    gap: 3px;
+  }
+  .champTile .portrait {
+    border-radius: 4px;
+  }
+  .commitBar {
+    min-height: 58px;
+    gap: 8px;
+    padding-block: 8px;
+  }
+  .commitBar .portrait,
+  .emptySelect {
+    width: 32px;
+  }
+  .btn.commit {
+    height: 35px;
+    min-width: 90px;
+    font-size: 12px;
+    gap: 8px;
+  }
+  .chosen b {
+    font-size: 12px;
+  }
+  .chosen small {
+    font-size: 10px;
+  }
+  .removeSel {
+    height: 27px;
+    width: 26px;
+  }
+  .timelineScroll {
+    gap: 8px;
+    grid-template-columns: 3fr 2fr;
+  }
+  .timeGroup:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .timeGroup:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .timeGroup:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .timeGroup:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .groupLabel {
+    font-size: 9px;
+    margin-bottom: 4px;
+  }
+  .phaseSteps {
+    gap: 3px;
+  }
+  .timeStep {
+    height: 7.5vw;
+    border-radius: 4px;
+  }
+  .timeStep > span:not(.portrait) {
+    font-size: 9px;
+  }
+  .timeStep.now > span:not(.portrait) {
+    font-size: 11px;
+  }
+  .hintButtons {
+    width: 100%;
+    margin-top: 3px;
+  }
+  .hintButtons button {
+    flex: 1;
+    font-size: 11px;
+    padding: 0 8px;
+    height: 33px;
+  }
+  .insightBar .row {
+    gap: 8px;
+  }
+  .insightBar p,
+  .insightBar .muted {
+    font-size: 11px;
+  }
+  .footer {
+    gap: 8px;
+    font-size: 10px;
+  }
+  h1 {
+    font-size: 22px;
+    flex-wrap: wrap;
+  }
+  h2 {
+    font-size: 15px;
+  }
+  .subHeading {
+    font-size: 14px;
+  }
+  .pageTitle p,
+  .sectionHead .muted {
+    font-size: 12px;
+  }
+  .labControls,
+  .control {
+    gap: 8px;
+  }
+  .control {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .seg button {
+    padding-inline: 8px;
+  }
+  .coverage .metric {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .metric > div > span {
+    font-size: 10px;
+    line-height: 1.3;
+    min-height: 27px;
+    display: block;
+  }
+  .metric strong {
+    font-size: 27px;
+    margin-top: 2px;
+  }
+  .metric small {
+    font-size: 15px;
+  }
+  .quickWin {
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 8px;
+  }
+  .quickWin .row {
+    gap: 8px;
+    flex: 1;
+    min-width: 211px;
+  }
+  .quickWin .kicker {
+    font-size: 10px;
+  }
+  .pairView.small b {
+    font-size: 11px;
+  }
+  .pairView.small .portrait {
+    width: 21px;
+  }
+  .heat {
+    grid-template-columns: 65px repeat(var(--n), minmax(0, 1fr));
+    min-width: calc(65px + var(--n) * 30px);
+    gap: 3px;
+  }
+  .heatScroll {
+    padding: 2px;
+  }
+  .heatH,
+  .axisTitle {
+    gap: 3px;
+    padding: 0 2px 0 0;
+    font-size: 10px;
+  }
+  .heatH span {
+    font-size: 9px;
+  }
+  .heat .portrait {
+    width: 23px;
+  }
+  .heatCell,
+  .heatSelf {
+    height: 32px;
+    border-radius: 4px;
+    font-size: 12px;
+    gap: 1px;
+  }
+  .heatCell svg {
+    width: 11px;
+  }
+  .legend {
+    gap: 8px;
+    font-size: 11px;
+  }
+  .legend small {
+    margin-left: 0;
+  }
+  .responseBanner {
+    padding: 12px;
+  }
+  .responseBanner .pairView b {
+    font-size: 12px;
+  }
+  .responseBanner .portrait {
+    width: 26px;
+  }
+  .responseBanner .tag {
+    font-size: 9px;
+  }
+  .replyBody {
+    gap: 12px;
+  }
+  .decision {
+    gap: 8px;
+  }
+  .lineItem {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .lineItem .pairView {
+    flex: 1;
+  }
+  .addDrill {
+    padding: 4px 8px;
+    min-width: 52px;
+  }
+  .sectionHead {
+    margin-bottom: 12px;
+  }
+  .planPage .pageTitle .row {
+    gap: 8px;
+  }
+  .planPage .pageTitle button {
+    font-size: 11px;
+    padding-inline: 8px;
+  }
+  .depthRow {
+    gap: 8px;
+  }
+  .depthRow > span {
+    width: 62px;
+    font-size: 11px;
+  }
+  .depthIcons,
+  .lockIcons {
+    gap: 3px;
+  }
+  .depthIcons .portrait,
+  .lockIcons .portrait {
+    width: clamp(17px, 5.4vw, 27px);
+    border-radius: 3px;
+  }
+  .depthIcons small {
+    font-size: 10px;
+  }
+  .depthRow b {
+    font-size: 12px;
+  }
+  .planLegend small {
+    margin: 0;
+  }
+  .planBlock .seg button,
+  .scout .seg button {
+    max-width: 122px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .scout .seg {
+    max-width: 100%;
+    flex: 1 0 auto;
+  }
+  .scoutFilter > svg {
+    display: none;
+  }
+  .scoutFilter {
+    gap: 8px;
+    padding: 12px;
+  }
+  .scoutFilter .select {
+    flex: 1 0 38%;
+  }
+  .scoutFilter .select select {
+    font-size: 12px;
+    height: 31px;
+  }
+  .scoutFilter .icon {
+    height: 31px;
+  }
+  .scoutFilter .select:last-of-type {
+    flex-basis: 30%;
+  }
+  .macro {
+    grid-template-columns: 1fr 1fr;
+  }
+  .macroStat {
+    padding: 12px;
+    grid-template-columns: 1fr auto;
+  }
+  .macroStat:nth-child(3) {
+    border: 0;
+  }
+  .macroStat > b {
+    grid-row: 1/3;
+    grid-column: 2;
+    font-size: 25px;
+  }
+  .macroStat small {
+    font-size: 10px;
+  }
+  .macroStat > span {
+    font-size: 11px;
+  }
+  .statRow {
+    gap: 8px;
+  }
+  .profileFaces {
+    gap: 8px;
+  }
+  .profileFaces .portrait {
+    width: clamp(22px, 7vw, 37px);
+  }
+  .playerPool,
+  .profile {
+    gap: 8px;
+  }
+  .profileName {
+    width: 32%;
+  }
+  .profileName b {
+    font-size: 12px;
+  }
+  .profileName small {
+    font-size: 10px;
+  }
+  .sampleRow {
+    font-size: 11px;
+    gap: 8px;
+  }
+  .sampleRow > span:nth-child(2) {
+    margin-left: 0;
+  }
+  .sampleFaces {
+    gap: 2px;
+  }
+  .sampleFaces .portrait {
+    width: 5.4vw;
+  }
+  .dhead,
+  .dbody {
+    padding: 16px;
+  }
+  .dhead h2 {
+    font-size: 16px;
+  }
+  .stack {
+    gap: 12px;
+  }
+  .twoFields {
+    gap: 12px;
+  }
+  .turnOpts {
+    gap: 8px;
+  }
+  .turnOpts > svg {
+    display: none;
+  }
+  .turnOpts .seg button {
+    font-size: 11px;
+  }
+  .archiveCards {
+    gap: 4px;
+  }
+  .archiveCards button {
+    padding: 8px;
+  }
+  .archiveCards b {
+    font-size: 14px;
+  }
+  .archiveCards small {
+    font-size: 9px;
+  }
+  .archiveRow {
+    grid-template-columns: 71px 18px 1fr 1fr;
+    font-size: 10px;
+    gap: 2px;
+  }
+  .archiveRow button {
+    font-size: 11px;
+    padding: 4px;
+  }
+  .archiveRow small,
+  .archiveRow em {
+    font-size: 9px;
+  }
+  .archiveRow span {
+    overflow-wrap: anywhere;
+  }
+  .archiveRow .dot {
+    display: none;
+  }
+  .toolbar .search {
+    flex-basis: 100%;
+  }
+  .dbody .toolbar .select {
+    flex: 1 1 30%;
+  }
+  .dbody .toolbar select {
+    font-size: 11px;
+    padding-left: 8px;
+  }
+  .miniGrid {
+    grid-template-columns: repeat(auto-fill, minmax(61px, 1fr));
+    gap: 4px;
+  }
+  .dbody .btn {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+  .profileStats {
+    gap: 8px;
+  }
+  .heroProfile .portrait {
+    width: 49px;
+  }
+  .toast {
+    font-size: 12px;
+    padding: 12px 16px;
+    width: max-content;
+  }
+}
+@media (max-width: 365px) {
+  .headTools .help {
+    display: none;
+  }
+  .headTools {
+    gap: 4px;
+  }
+  .brand strong {
+    font-size: 16px;
+  }
+  .nav button {
+    font-size: 10px;
+  }
+  .stripTitle {
+    gap: 4px;
+  }
+  .squad .teamCode,
+  .turnCount span,
+  .replayButtons .btn svg,
+  .axisTitle svg,
+  .slotNumber {
+    display: none;
+  }
+  .openTape span {
+    max-width: 10ch;
+  }
+  .turnText h1 {
+    font-size: 14px;
+  }
+  .btn.commit svg {
+    display: none;
+  }
+  .commitBar .icon.removeSel {
+    display: none;
+  }
+  .timeStep {
+    height: 23px;
+  }
+  .depthIcons small,
+  .profileName small,
+  .planLegend small {
+    display: none;
+  }
+  .archiveCards small {
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (max-width: 1100px) {
+  .turnHead .turnCount {
+    font-size: 26px;
+  }
+  .turnCount span {
+    font-size: 13px;
+  }
+  .nav {
+    gap: 0;
+  }
+  .nav button {
+    font-size: 13px;
+  }
+  .bar {
+    gap: 16px;
+  }
+  .turnText h1 {
+    font-size: 18px;
+  }
+  .labGrid .heat {
+    grid-template-columns: 88px repeat(var(--n), minmax(0, 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .bar {
+    gap: 0;
+  }
+  .pickSlot .slotNumber {
+    font-size: 10px;
+  }
+}
+@media (max-width: 610px) {
+  .nav button {
+    font-size: 11px;
+    gap: 4px;
+  }
+  .labGrid .heat {
+    grid-template-columns: 66px repeat(var(--n), minmax(0, 1fr));
+    gap: 3px;
+  }
+  .turnHead .turnCount {
+    font-size: 22px;
+  }
+  .turnText h1 {
+    font-size: 15px;
+  }
+  .roles {
+    gap: 2px;
+  }
+  .filterLine {
+    gap: 8px;
+  }
+  .stripR .under {
+    gap: 4px;
+  }
+  .squad span,
+  .squad b {
+    font-size: 9px;
+  }
+  .metric strong {
+    font-size: 23px;
+  }
+  .metric small {
+    font-size: 13px;
+  }
+  .metric > div > span {
+    font-size: 11px;
+  }
+  .gamebar .res {
+    font-size: 10px;
+  }
+}

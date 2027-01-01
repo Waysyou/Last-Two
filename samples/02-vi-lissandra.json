@@ -1,0 +1,329 @@
+{
+  "version": "last-two/1",
+  "series": {
+    "title": "C9 vs FLY · Additional drill",
+    "teams": [
+      "Cloud9",
+      "FlyQuest"
+    ],
+    "format": 5,
+    "patch": "16.10",
+    "games": [
+      {
+        "first": 0,
+        "blue": 1,
+        "actions": [
+          "Varus",
+          "Orianna",
+          "Ambessa",
+          "Nautilus",
+          "Karma",
+          "JarvanIV",
+          "Cassiopeia",
+          "Lucian",
+          "Milio",
+          "Corki",
+          "Nami",
+          "Rumble",
+          "Aurora",
+          "Shen",
+          "Vi",
+          "Nocturne",
+          "Viktor",
+          "Sion",
+          "LeeSin",
+          "XinZhao"
+        ],
+        "redo": [],
+        "pins": {
+          "Rumble": "top",
+          "XinZhao": "jng",
+          "Viktor": "mid",
+          "Lucian": "bot",
+          "Milio": "sup",
+          "Sion": "top",
+          "LeeSin": "jng",
+          "Cassiopeia": "mid",
+          "Corki": "bot",
+          "Nami": "sup"
+        },
+        "result": 0,
+        "ref": "LOLTMNT02_411013",
+        "recordedPins": true
+      },
+      {
+        "first": 1,
+        "blue": 0,
+        "actions": [
+          "Ziggs",
+          "Orianna",
+          "Varus",
+          "Karma",
+          "Anivia",
+          "Ambessa",
+          "JarvanIV",
+          "Ashe",
+          "Seraphine",
+          "Caitlyn",
+          "Bard",
+          "Annie",
+          "TwistedFate",
+          "MonkeyKing",
+          "Hwei",
+          "Nocturne",
+          "Naafiri",
+          "Jayce",
+          "Ryze",
+          "Yorick"
+        ],
+        "redo": [],
+        "pins": {
+          "Yorick": "top",
+          "Naafiri": "jng",
+          "Annie": "mid",
+          "Ashe": "bot",
+          "Seraphine": "sup",
+          "Jayce": "top",
+          "JarvanIV": "jng",
+          "Ryze": "mid",
+          "Caitlyn": "bot",
+          "Bard": "sup"
+        },
+        "result": 0,
+        "ref": "LOLTMNT02_411042",
+        "recordedPins": true
+      },
+      {
+        "first": 1,
+        "blue": 0,
+        "actions": [
+          "Ziggs",
+          "Orianna",
+          "Nocturne",
+          "Karma",
+          "Varus",
+          "Anivia",
+          "Lulu",
+          "TwistedFate",
+          "Nautilus",
+          "Sylas",
+          "Sivir",
+          "Senna",
+          "Nasus",
+          "Vayne",
+          "Gnar",
+          "Renekton",
+          "Ambessa",
+          "KSante",
+          "Shyvana",
+          "Hwei"
+        ],
+        "redo": [],
+        "pins": {
+          "TwistedFate": "top",
+          "Ambessa": "jng",
+          "Hwei": "mid",
+          "Senna": "bot",
+          "Nautilus": "sup",
+          "KSante": "top",
+          "Shyvana": "jng",
+          "Sylas": "mid",
+          "Sivir": "bot",
+          "Lulu": "sup"
+        },
+        "result": 1,
+        "ref": "LOLTMNT02_409890",
+        "recordedPins": true
+      },
+      {
+        "first": 0,
+        "blue": 1,
+        "actions": [
+          "Anivia",
+          "Orianna",
+          "Nasus",
+          "Varus",
+          "Shen",
+          "Ziggs",
+          "Karma",
+          "Ezreal",
+          "Nocturne",
+          "MonkeyKing",
+          "Aurora",
+          "Neeko",
+          "Jhin",
+          "Ahri",
+          "MissFortune",
+          "Gnar",
+          "Taliyah",
+          "Yunara",
+          "Renekton",
+          "Quinn"
+        ],
+        "redo": [],
+        "pins": {
+          "Quinn": "top",
+          "Nocturne": "jng",
+          "Taliyah": "mid",
+          "Ezreal": "bot",
+          "Neeko": "sup",
+          "Renekton": "top",
+          "MonkeyKing": "jng",
+          "Aurora": "mid",
+          "Yunara": "bot",
+          "Karma": "sup"
+        },
+        "result": 1,
+        "ref": "LOLTMNT02_409902",
+        "recordedPins": true
+      },
+      {
+        "first": 0,
+        "blue": 1,
+        "actions": [
+          "Nasus",
+          "Ziggs",
+          "Anivia",
+          "Orianna",
+          "Vayne",
+          "Varus",
+          "Gnar",
+          "Kalista",
+          "Renata",
+          "Jhin",
+          "Alistar",
+          "Akali"
+        ],
+        "redo": [],
+        "pins": {},
+        "result": null,
+        "ref": "LOLTMNT02_411078"
+      }
+    ],
+    "plans": [
+      [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    ],
+    "book": {
+      "roles": [
+        "jng",
+        "mid"
+      ],
+      "pairs": [
+        [
+          "Sejuani",
+          "Swain"
+        ],
+        [
+          "Poppy",
+          "Swain"
+        ],
+        [
+          "Trundle",
+          "Ahri"
+        ],
+        [
+          "Vi",
+          "Lissandra"
+        ],
+        [
+          "Sejuani",
+          "Ahri"
+        ],
+        [
+          "Vi",
+          "Swain"
+        ]
+      ],
+      "enabled": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "notes": "Try the same Poppy and Trundle bans, then deny Swain again. Practice Vi + Lissandra as a fallback. Check prior role counts before committing scrim time.",
+    "watches": [],
+    "cutoff": "2026-05-23 20:10:31"
+  }
+}

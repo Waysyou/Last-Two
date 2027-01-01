@@ -1,0 +1,298 @@
+{
+  "version": "last-two/1",
+  "series": {
+    "title": "C9 vs FLY · Five-game rehearsal",
+    "teams": [
+      "Cloud9",
+      "FlyQuest"
+    ],
+    "format": 5,
+    "patch": "16.10",
+    "games": [
+      {
+        "first": 0,
+        "blue": 1,
+        "actions": [],
+        "redo": [],
+        "pins": {},
+        "result": null,
+        "ref": "LOLTMNT02_411013"
+      }
+    ],
+    "plans": [
+      [
+        [
+          {
+            "id": "Renekton",
+            "fixed": false
+          },
+          {
+            "id": "JarvanIV",
+            "fixed": false
+          },
+          {
+            "id": "Annie",
+            "fixed": false
+          },
+          {
+            "id": "Corki",
+            "fixed": false
+          },
+          {
+            "id": "Nami",
+            "fixed": false
+          }
+        ],
+        [
+          {
+            "id": "Sion",
+            "fixed": false
+          },
+          {
+            "id": "Pantheon",
+            "fixed": false
+          },
+          {
+            "id": "Hwei",
+            "fixed": false
+          },
+          {
+            "id": "Ezreal",
+            "fixed": false
+          },
+          {
+            "id": "Bard",
+            "fixed": false
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "id": "KSante",
+            "fixed": false
+          },
+          {
+            "id": "MonkeyKing",
+            "fixed": false
+          },
+          {
+            "id": "Taliyah",
+            "fixed": false
+          },
+          {
+            "id": "Varus",
+            "fixed": false
+          },
+          {
+            "id": "Neeko",
+            "fixed": false
+          }
+        ],
+        [
+          {
+            "id": "Rumble",
+            "fixed": false
+          },
+          {
+            "id": "DrMundo",
+            "fixed": false
+          },
+          {
+            "id": "Viktor",
+            "fixed": false
+          },
+          {
+            "id": "Jhin",
+            "fixed": false
+          },
+          {
+            "id": "Seraphine",
+            "fixed": false
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "id": "Gnar",
+            "fixed": false
+          },
+          {
+            "id": "XinZhao",
+            "fixed": false
+          },
+          {
+            "id": "Ryze",
+            "fixed": false
+          },
+          {
+            "id": "Yunara",
+            "fixed": false
+          },
+          {
+            "id": "Nautilus",
+            "fixed": false
+          }
+        ],
+        [
+          {
+            "id": "Jayce",
+            "fixed": false
+          },
+          {
+            "id": "Nocturne",
+            "fixed": false
+          },
+          {
+            "id": "Orianna",
+            "fixed": false
+          },
+          {
+            "id": "Ashe",
+            "fixed": false
+          },
+          {
+            "id": "Lulu",
+            "fixed": false
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "id": "Gwen",
+            "fixed": false
+          },
+          {
+            "id": "Vi",
+            "fixed": false
+          },
+          {
+            "id": "Azir",
+            "fixed": false
+          },
+          {
+            "id": "Sivir",
+            "fixed": false
+          },
+          {
+            "id": "Rakan",
+            "fixed": false
+          }
+        ],
+        [
+          {
+            "id": "Ambessa",
+            "fixed": false
+          },
+          {
+            "id": "Shen",
+            "fixed": false
+          },
+          {
+            "id": "Cassiopeia",
+            "fixed": false
+          },
+          {
+            "id": "Caitlyn",
+            "fixed": false
+          },
+          {
+            "id": "Karma",
+            "fixed": false
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "id": "Aurora",
+            "fixed": false
+          },
+          {
+            "id": "Sejuani",
+            "fixed": true
+          },
+          {
+            "id": "Swain",
+            "fixed": true
+          },
+          {
+            "id": "Kalista",
+            "fixed": false
+          },
+          {
+            "id": "Renata",
+            "fixed": false
+          }
+        ],
+        [
+          {
+            "id": "Ornn",
+            "fixed": false
+          },
+          {
+            "id": "Trundle",
+            "fixed": false
+          },
+          {
+            "id": "Sylas",
+            "fixed": false
+          },
+          {
+            "id": "Aphelios",
+            "fixed": false
+          },
+          {
+            "id": "Alistar",
+            "fixed": false
+          }
+        ]
+      ]
+    ],
+    "book": {
+      "roles": [
+        "jng",
+        "mid"
+      ],
+      "pairs": [
+        [
+          "Sejuani",
+          "Swain"
+        ],
+        [
+          "Poppy",
+          "Swain"
+        ],
+        [
+          "Trundle",
+          "Ahri"
+        ],
+        [
+          "Vi",
+          "Lissandra"
+        ],
+        [
+          "Sejuani",
+          "Ahri"
+        ],
+        [
+          "Vi",
+          "Swain"
+        ]
+      ],
+      "enabled": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "notes": "This is a plan, not a replay. Keep Sejuani and Swain for G5. Try moving either into an earlier game and inspect the conflict before applying a replacement.",
+    "watches": [],
+    "cutoff": "2026-05-23 20:10:31"
+  }
+}

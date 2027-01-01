@@ -1,0 +1,24 @@
+LAST TWO 2.0    /    FEARLESS DRAFT ROOM
+
+Unzip this folder and double-click Last-Two.html in Edge or Chrome.
+It opens in English by default. Click 中文 at the top right for Chinese.
+No account, installation or network connection is required.
+
+Start with the Cloud9 vs FlyQuest Game 5 scenario (2-2, 40 Fearless locks).
+1. On the Practice screen, click "Let FLY take Swain" to see zero pairs left.
+2. Preview Vi + Lissandra, then click "Open full draft" for the 20-turn board.
+3. Click Win estimate to inspect stage-aware probability (previews never edit BP).
+4. Open Last Two to explore all 21 ban pairs, pick-order flips and role counts.
+5. Open Scout > Matchups for patch-aware pro comparisons and separate EUW ranked data.
+6. Open Brief to type notes, print a one-page PDF or export Markdown.
+
+Use Library > Import JSON to load the four worksheets in samples/.
+Use Export plan to back up drafts and notes before moving devices or clearing storage.
+
+Coverage counts draft options; model estimates display held-out accuracy and sample limits.
+Match data: ChainCC (CC BY 4.0) + Kaggle heyitsfahd/lolgamesdataset (MIT, ranked only).
+Game assets: Riot Data Dragon. See THIRD-PARTY-LICENSES.txt for full terms.
+
+解压后双击 Last-Two.html 打开（默认英文，右上角可切换「中文」）。
+中文详细操作见「使用说明.md」。四份演练文件在 samples 目录。
+真实训练笔记请另存备份，不要上传到公开仓库或演示视频。

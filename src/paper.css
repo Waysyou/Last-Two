@@ -1,0 +1,358 @@
+/* Built to travel with the coach */
+.printOnly {
+  display: none;
+}
+.paper {
+  --muted: #4d6270;
+  --dim: #52636c;
+  width: min(100%, 1080px);
+  margin-inline: auto;
+  padding: 35px 40px;
+  border-radius: 11px;
+  background: #f6f8f8;
+  color: #132536;
+  color-scheme: light;
+  font-size: 13px;
+}
+.paperTop,
+.paperMetrics,
+.paperRow,
+.paperStats,
+.paperLog,
+.paperSection h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.paperTop {
+  justify-content: space-between;
+  border-bottom: 3px solid #1a514e;
+  padding-bottom: 15px;
+}
+.paper .brand {
+  --mint: #127863;
+}
+.paper .brand strong {
+  color: #112435;
+}
+.paper .brand path:last-child {
+  fill: #112435;
+}
+.paperKicker {
+  font-size: 12px;
+  color: #147161;
+}
+.paper h1 {
+  margin: 6px 0 8px;
+  font-size: 25px;
+}
+.paper p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.paperSection {
+  padding: 16px 0;
+  border-bottom: 1px solid #c7d1d4;
+  break-inside: avoid;
+}
+.paperSection h2 {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #134c45;
+  flex-wrap: wrap;
+}
+.paperSection h2 span {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 550;
+}
+.paperRow {
+  margin: 8px 0;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.paperRow > b {
+  min-width: 100px;
+}
+.paperRow > .row {
+  flex: 1;
+}
+.paperMetrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 12px;
+}
+.paperMetrics b {
+  background: #dfece9;
+  padding: 10px 8px;
+  text-align: center;
+  border-radius: 5px;
+  color: #133f3a;
+}
+.paperLog {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 7px;
+}
+.paperLog > div {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex-direction: column;
+  background: #e8eff1;
+  padding: 6px 2px;
+  border-radius: 5px;
+  min-height: 75px;
+}
+.paperLog > div.ban {
+  background: #f2e9e8;
+}
+.paperLog small {
+  font-size: 10px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+.paperLog b {
+  font-size: 11px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.paperLog .portrait {
+  width: 30px;
+  border-radius: 4px;
+}
+.paperLog .ban .portrait {
+  filter: grayscale(0.8);
+}
+.paper table {
+  border-spacing: 0;
+  width: 100%;
+  font-size: 12px;
+  text-align: left;
+  min-width: 660px;
+}
+.paper th,
+.paper td {
+  padding: 5px 8px;
+  line-height: 1.4;
+}
+.paper th {
+  background: #dceae8;
+  color: #14493f;
+}
+.paper tr:nth-child(even) {
+  background: #eaf0f1;
+}
+.paper tr:nth-child(even) td {
+  border-bottom: 1px solid #c1d1d5;
+}
+.paperStats {
+  display: grid;
+  grid-template-columns: 1fr repeat(3, 1.45fr);
+  margin-top: 4px;
+}
+.paperStats > span:first-child {
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+.paper textarea {
+  margin-top: 4px;
+  background: #fff;
+  border-color: #bbcdd1;
+  color: #152535;
+}
+.paper textarea::placeholder {
+  color: #61757d;
+}
+.paperFoot {
+  padding-top: 13px;
+  line-height: 1.5;
+  font-size: 11px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.paperFoot a,
+.paper .link {
+  color: #147161 !important;
+}
+@media screen and (max-width: 760px) {
+  .paper {
+    font-size: 12px;
+    padding: 15px;
+  }
+  .paperTop .brand {
+    display: none;
+  }
+  .paper h1 {
+    font-size: 20px;
+  }
+  .paperKicker {
+    font-size: 10px;
+  }
+  .paperSection h2 {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .paperMetrics,
+  .paperStats {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .paperLog {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .paperLog small {
+    font-size: 9px;
+  }
+  .paperLog b {
+    font-size: 10px;
+  }
+  .paperLog > div {
+    min-height: 62px;
+  }
+  .paperLog .portrait {
+    width: 23px;
+  }
+  .paperRow > b {
+    min-width: 69px;
+  }
+  .paperRow > .row {
+    flex-basis: 100%;
+  }
+}
+@page {
+  size: A4 portrait;
+  margin: 11mm;
+}
+@media print {
+  :root {
+    color-scheme: light;
+    background: #fff;
+    font-size: 10pt;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  html,
+  body,
+  #root {
+    background: #fff;
+    color: #10242d;
+    min-height: 0;
+    margin: 0;
+    display: block;
+  }
+  .no-print,
+  dialog,
+  .toast {
+    display: none !important;
+  }
+  .printOnly {
+    display: block;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+    min-height: 28pt;
+  }
+  .shell,
+  .paper {
+    width: 100%;
+    max-width: none;
+    background: #fff;
+    padding: 0;
+    margin: 0;
+    border: 0;
+  }
+  .pageStack {
+    display: block;
+  }
+  .paper {
+    font-size: 8.4pt;
+  }
+  .paper h1 {
+    font-size: 16pt;
+    margin: 4px 0 5px;
+  }
+  .paperKicker,
+  .paper p,
+  .paperSection h2 span {
+    font-size: 7.7pt;
+  }
+  .paperTop {
+    padding-bottom: 9px;
+    border-width: 2px;
+  }
+  .paperSection {
+    padding: 9px 0;
+  }
+  .paperSection h2 {
+    font-size: 10pt;
+    margin-bottom: 7px;
+    gap: 7px;
+    break-after: avoid;
+  }
+  .paperRow {
+    margin: 5px 0;
+  }
+  .paperRow > b {
+    min-width: 78px;
+  }
+  .paperMetrics {
+    gap: 6px;
+    margin-bottom: 6px;
+  }
+  .paperMetrics b {
+    padding: 6px;
+  }
+  .paper .pairView.small .portrait {
+    width: 19px;
+  }
+  .paper .pairView.small b {
+    font-size: 8pt;
+  }
+  .paperLog {
+    gap: 5px;
+  }
+  .paperLog > div {
+    min-height: 56px;
+    gap: 2px;
+    padding: 3px 1px;
+  }
+  .paperLog small {
+    font-size: 6.3pt;
+  }
+  .paperLog b {
+    font-size: 7pt;
+  }
+  .paperLog .portrait {
+    width: 24px;
+  }
+  .paper .tableScroll {
+    overflow: visible;
+  }
+  .paper table {
+    font-size: 7.9pt;
+    min-width: 0;
+  }
+  .paper th,
+  .paper td {
+    padding: 3px 6px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .paperFoot {
+    padding-top: 8px;
+    font-size: 7.1pt;
+  }
+  .paperSection.notes {
+    break-inside: auto;
+  }
+}
+
+.paperFoot a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

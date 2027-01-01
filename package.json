@@ -1,0 +1,36 @@
+{
+  "name": "last-two",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "build": "npm run check && node tools/bundle.mjs",
+    "start": "python run.py",
+    "qa": "node tests/browser.mjs",
+    "a11y": "node tests/accessibility.mjs",
+    "samples": "tsx tools/examples.ts",
+    "proof": "node tools/proof.mjs",
+    "audit:replay": "tsx tools/replay-check.ts",
+    "audit:model": "tsx tools/parity-local.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource-variable/jetbrains-mono": "^6.0.2",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "axe-core": "^4.11.1",
+    "esbuild": "^0.27.0",
+    "playwright": "^1.56.0",
+    "prettier": "^3.8.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
