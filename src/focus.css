@@ -114,10 +114,121 @@ details summary:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
 .metricTable tr>:first-child{text-align:left;font-family:var(--font)}
 .modelReveal{min-height:34px}
 
+/* Zero-click live Coach Console home screen. */
+.consoleHome{max-width:1480px;margin:14px auto 0}
+.consoleHeader{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.consoleHeader h1{margin:2px 0 4px}
+.consoleActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.kpiStrip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:12px}
+.kpiCard{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--panel);border:1px solid var(--edge);border-radius:6px;padding:11px 14px;text-align:left;transition:background .15s,border-color .15s}
+.kpiCard:hover{background:var(--shade);border-color:var(--edge2)}
+.kpiCard small{font-size:12px;color:var(--muted);font-weight:550}
+.kpiCard strong{font-size:21px;line-height:1.15;font-weight:600;color:var(--text);letter-spacing:-.5px}
+.kpiCard strong span{font-size:14px;font-weight:500;color:var(--muted)}
+.kpiCard .mint,.kpiSub .mint{color:var(--mint)}
+.kpiSub{font-size:12px;color:var(--dim);line-height:1.35}
+.consoleGrid{grid-template-columns:minmax(0,1.08fr) minmax(0,1.12fr) minmax(270px,.92fr);margin-top:16px;gap:16px}
+.consoleHome .consolePanel{padding:16px 18px;gap:12px;display:flex;flex-direction:column}
+.consoleHead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.consoleHead h2{font-size:16px;font-weight:600;margin:0}
+.consoleHead p{font-size:12px;margin-top:3px}
+.consoleHead .link{font-size:12px;white-space:nowrap;color:var(--mint);gap:6px}
+.miniHeat{display:grid;grid-template-columns:76px repeat(7,minmax(0,1fr));gap:3px;align-items:center}
+.miniCorner,.miniHead,.miniSide,.miniSelf,.miniCell{display:flex;align-items:center;justify-content:center}
+.miniCorner{color:var(--dim)}
+.miniHead .portrait{width:26px;height:26px;border-radius:4px}
+.miniRow{display:contents}
+.miniSide{justify-content:flex-end;padding-right:6px;font-size:11px;color:var(--muted);font-weight:550}
+.miniSide span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.miniSelf{color:var(--dim);font-size:13px;height:28px}
+.miniCell{height:28px;border-radius:3px;font-size:12px;font-weight:700;font-family:var(--numbers);background:var(--deep);color:var(--muted);border:1px solid transparent;transition:transform .1s,border-color .15s}
+.miniCell:hover{border-color:var(--text);transform:scale(1.06);z-index:1}
+.miniCell.safe{background:rgba(105,223,189,.18);color:var(--mint)}
+.miniCell.risk{background:var(--hover);color:var(--text)}
+.miniCell.broken{background:var(--deep);color:var(--dim)}
+.miniLegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.miniLegend span{display:inline-flex;align-items:center;gap:6px}
+.miniLegend i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.miniLegend i.safe{background:var(--mint)}
+.miniLegend i.risk{background:#7e8287}
+.miniLegend i.broken{background:var(--deep);border:1px solid var(--edge2)}
+.wipeoutBox{background:var(--deep);border-radius:5px;padding:12px;display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.wipeoutBox b{font-size:12px;color:var(--muted);font-weight:600}
+.wipeChip{background:var(--panel);border:1px solid var(--edge2);color:var(--text);font-size:12px;font-weight:550;padding:5px 10px;border-radius:4px}
+.wipeChip:hover{border-color:var(--mint);color:var(--mint)}
+.consoleBoardStrip{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--deep);padding:10px 12px;border-radius:5px}
+.miniTeam{display:flex;align-items:center;gap:8px}
+.miniTeam small{font:600 11px var(--numbers);color:var(--muted)}
+.miniTeam>div{display:flex;gap:4px}
+.miniTeam .portrait{width:28px;height:28px;border-radius:4px}
+.vsIcon{color:var(--dim)}
+.consoleHome .practiceMain{gap:12px;justify-content:flex-start}
+.consoleHome .practiceResult{gap:10px}
+.consoleHome .practiceResult h2{font-size:19px}
+.consoleHome .pickDuo{--face:68px;gap:48px}
+.consoleHome .bigPick b{font-size:13px;margin:6px auto 1px}
+.consoleHome .practiceAction{gap:8px}
+.consoleHome .practiceAction p{font-size:12px}
+.consoleHome .practiceAction .btn{height:36px;min-width:200px;font-size:13px;gap:10px}
+.compactPrepared{gap:8px;margin:2px 0 0;border-top:1px solid var(--edge);padding-top:10px}
+.compactPrepared .smallDuo .portrait{width:28px;height:28px}
+.compactPrepared b{font-size:13px}
+.compactPrepared small{font-size:11px;margin-top:1px}
+.consoleFooterRow{padding-top:6px;gap:8px;align-items:center;flex-wrap:wrap}
+.tinyNote{font-size:12px}
+.shiftList{display:flex;flex-direction:column;gap:8px}
+.shiftItem{display:flex;align-items:center;gap:10px;background:var(--deep);padding:8px 10px;border-radius:5px;text-align:left;border:1px solid transparent}
+.shiftItem:hover{border-color:var(--edge2);background:var(--shade)}
+.shiftItem .portrait{width:34px;height:34px;border-radius:4px;flex:none}
+.shiftMeta{display:flex;flex-direction:column;gap:2px;min-width:0}
+.shiftMeta b{font-size:13px;color:var(--text)}
+.shiftMeta small{font-size:11px;color:var(--muted)}
+.shiftDelta{margin-left:auto;font-size:13px;font-weight:600;white-space:nowrap}
+.shiftDelta.pos{color:var(--mint)}
+.shiftDelta.neg{color:var(--muted)}
+.compactTicks{margin:8px 0}
+.compactTicks i{height:14px}
+.consoleHome .caseNumber{font-size:28px;margin:8px 0 6px;gap:10px}
+.consoleHome .caseNumber small{font-size:14px}
+.plainText{color:var(--text)}
+.consoleQuickLinks{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.consoleQuickLinks button{display:flex;align-items:center;gap:8px;background:var(--deep);padding:10px 12px;border-radius:5px;font-size:13px;font-weight:550;color:var(--text);text-align:left}
+.consoleQuickLinks button:hover{background:var(--shade);color:var(--mint)}
+.consoleQuickLinks button svg:first-child{color:var(--mint)}
+.consoleQuickLinks button svg:last-child{margin-left:auto;color:var(--dim)}
+@media(max-width:1200px){
+.kpiStrip{grid-template-columns:repeat(3,minmax(0,1fr))}
+.consoleGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.consoleGrid .practiceSide{grid-column:1 / -1}
+}
+@media(max-width:860px){
+.kpiStrip{grid-template-columns:repeat(2,minmax(0,1fr))}
+.consoleGrid{grid-template-columns:1fr}
+.consoleHome{max-width:655px}
+}
+@media(max-width:610px){
+.kpiStrip{grid-template-columns:1fr 1fr;gap:8px}
+.kpiCard{padding:11px 12px}
+.kpiCard strong{font-size:17px}
+.consoleHome .consolePanel{padding:16px}
+.miniHeat{grid-template-columns:68px repeat(7,minmax(0,1fr))}
+.miniSide{font-size:10px;padding-right:4px}
+.miniCell{height:24px;font-size:11px}
+.miniHead .portrait{width:22px;height:22px}
+.consoleBoardStrip{gap:8px;padding:8px}
+.miniTeam .portrait{width:24px;height:24px}
+}
+@media(max-width:390px){
+.kpiStrip{grid-template-columns:1fr}
+.consoleActions{width:100%}
+.consoleActions .btn{flex:1;justify-content:center;font-size:12px;padding:0 8px}
+.miniHeat{grid-template-columns:62px repeat(7,minmax(0,1fr))}
+}
+
 @media(max-height:820px) and (min-width:861px){
-.practice{max-width:1024px;margin-top:22px}
-.practiceGrid{margin-top:18px}
-.practiceGrid .panel{padding:22px 28px}
+.practice:not(.consoleHome){max-width:1024px;margin-top:22px}
+.practiceGrid:not(.consoleGrid){margin-top:18px}
+.practiceGrid:not(.consoleGrid) .panel{padding:22px 28px}
 .practiceIntro h1{font-size:30px}
 .practiceMain{gap:18px}
 .practiceBans{font-size:12px;gap:12px}
