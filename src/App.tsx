@@ -100,7 +100,7 @@ function initial() {
       s: validate(x.s),
       saved,
       lang: x.v===2&&x.lang === 'zh' ? ('zh' as const) : ('en' as const),
-      page: (x.v===2&&x.page!=='practice'?'draft':'practice') as Page,
+      page: (x.v===2 && ['practice','draft','lab','series','scout','matchups','brief'].includes(x.page) ? x.page : 'practice') as Page,
       unavailable: false,
     }
   } catch {
@@ -121,8 +121,9 @@ function App() {
   const [writeFail, failed] = useState(init.unavailable)
   const hint = new URLSearchParams(location.search).get('lang')
   const [lang, language] = useState<Language>(hint === 'zh' || hint === 'en' ? hint : init.lang)
-  const [page, show] = useState<Page>(init.page==='practice'&&canGuide(init.s)?'practice':'draft'),
+  const [page, show] = useState<Page>(init.page==='practice'&&canGuide(init.s)?'practice':init.page==='practice'?'draft':init.page),
     [modal, open] = useState<Modal>(null)
+  const effectivePage: Page = page === 'practice' && !canGuide(s) ? 'draft' : page
   const [note, notify] = useState(''),
     [look, see] = useState(''),
     [epoch, reset] = useState(0)
@@ -145,14 +146,22 @@ function App() {
     document.title = t('Last Two · 全局 BP 战术室', 'Last Two · Fearless Draft Room')
   }, [lang, t])
   useEffect(() => {
+    if (page === 'practice' && !canGuide(s)) {
+      show('draft')
+      notify(t('当前对局已变化，已切换到完整选禁台', 'Switched from featured demo to Draft board'))
+      window.clearTimeout(timer.current)
+      timer.current = window.setTimeout(() => notify(''), 3300)
+    }
+  }, [page, s, t])
+  useEffect(() => {
     if (init.unavailable) return
     try {
-      localStorage.setItem(STORE, JSON.stringify({ v:2,s,saved, lang, page }))
+      localStorage.setItem(STORE, JSON.stringify({ v:2,s,saved, lang, page: effectivePage }))
       failed(false)
     } catch {
       failed(true)
     }
-  }, [s, saved, lang, page, init])
+  }, [s, saved, lang, effectivePage, init])
   function set(next:Series){
     updateSeries(next.games===s.games?next:refreshBook(next))
   }
@@ -249,7 +258,7 @@ function App() {
               <button
                 key={slug}
                 data-page={slug}
-                aria-current={page === slug||page==='practice'&&slug==='lab'||page==='matchups'&&slug==='scout' ? 'page' : undefined}
+                aria-current={effectivePage === slug||effectivePage==='practice'&&slug==='lab'||effectivePage==='matchups'&&slug==='scout' ? 'page' : undefined}
                 onClick={() => go(slug)}
               >
                 <Icon size={17} />
@@ -295,13 +304,13 @@ function App() {
             {t('无法自动保存，请导出方案备份。', 'Autosave unavailable. Export a backup in Library.')}
           </div>
         )}
-        {(page!=='practice'||!canGuide(s))&&<MatchStrip />}
-         {(page==='scout'||page==='matchups')&&<div className="row scoutTabs">
-          <div className="seg"><button aria-pressed={page==='scout'} onClick={()=>go('scout')}>{t('队伍','Teams')}</button>
-          <button data-testid="matchups" aria-pressed={page==='matchups'} onClick={()=>go('matchups')}>{t('英雄对位','Matchups')}</button></div>
+        {effectivePage!=='practice'&&<MatchStrip />}
+         {(effectivePage==='scout'||effectivePage==='matchups')&&<div className="row scoutTabs">
+          <div className="seg"><button aria-pressed={effectivePage==='scout'} onClick={()=>go('scout')}>{t('队伍','Teams')}</button>
+          <button data-testid="matchups" aria-pressed={effectivePage==='matchups'} onClick={()=>go('matchups')}>{t('英雄对位','Matchups')}</button></div>
          </div>}
         <div key={epoch}>
-          {page==='practice'&&canGuide(s)?<Practice/>:page==='matchups'?<Matchups/>:page === 'draft'||page==='practice' ? (
+          {effectivePage==='practice'?<Practice/>:effectivePage==='matchups'?<Matchups/>:effectivePage === 'draft' ? (
             <Board />
           ) : page === 'lab' ? (
             <Lab />

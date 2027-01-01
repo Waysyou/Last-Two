@@ -767,7 +767,7 @@ export function Lab() {
               : t('第 12 手局面 · 保留我方二轮禁用', 'After the first six picks. Your second-round bans stay in place.')}
           </p>
         </div>
-        <div className="labControls">{canGuide(s)&&<button className="btn" onClick={()=>go('practice')}>{t('快速演示','Quick walkthrough')}</button>}
+        <div className="labControls">{canGuide(s)&&<button className="btn" onClick={()=>go('practice')}>{t('控制台总览','Console overview')}</button>}
           <div className="control">
             <span>{t('我方顺序', 'Pick order')}</span>
             <TeamToggle
