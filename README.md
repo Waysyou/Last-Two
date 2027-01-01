@@ -54,6 +54,11 @@ To deploy online, serve `dist/` unchanged over HTTPS with `index.html` at the ro
 - **Last Two**: Edit up to 16 pairs for any two roles; test 0, 1 or 2 denials where legal; jump from any cell straight to turn 17.
 - **Series**: Rectangular Hungarian assignment over 50 slots with locked picks, manual reservations and conflict warnings.
 - **Library**: Up to 24 local snapshots plus JSON import/export ([four example worksheets](samples/) included).
+- **Optional local GRID import (`tools/grid_import.py`)**: Converts a locally held GRID LoL series feed (`.jsonl` or `.jsonl.zst`, with `zstandard`, Python 3.14 `compression.zstd`, or `zstd` CLI) into a `last-two/1` JSON worksheet preserving real turn order, UTC timestamps, rollback handling, and multi-session selection. No GRID data is bundled, downloaded or committed; import outputs default to `*.grid.json` (gitignored).
+
+```sh
+python -m tools.grid_import path/to/events_SERIES_grid.jsonl.zst
+```
 
 ## Verify
 

@@ -39,4 +39,4 @@ Review the [Riot general developer policy](https://developer.riotgames.com/polic
 | JetBrains Mono variable | Numeric data | SIL Open Font License 1.1 |
 | NumPy (`requirements-train.txt`, optional) | Re-fitting statistical models locally | BSD-3-Clause (not bundled in HTML) |
 
-Installed npm versions and development tools are pinned in **package-lock.json**. Bundling copies upstream license texts to **dist/THIRD-PARTY-LICENSES.txt** and embeds them in the portable document. No GRID data is bundled.
+Installed npm versions and development tools are pinned in **package-lock.json**. Bundling copies upstream license texts to **dist/THIRD-PARTY-LICENSES.txt** and embeds them in the portable document. **No GRID data is bundled, hosted or committed**; `tools/grid_import.py` is an optional local converter for user-supplied hackathon GRID feeds, tested exclusively with synthetic fixtures (`tests/test_grid_import.py`).

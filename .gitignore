@@ -24,4 +24,6 @@ stl-hackathon-2026-grid-starter/
 playwright-report/
 test-results/
 *.private.json
+*.grid.json
+grid-import-*.json
 web/art/

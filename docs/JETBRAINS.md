@@ -22,6 +22,7 @@ The project was developed and verified in **PyCharm 2024.2.1** on Windows. PyCha
 | **Archive tests** | `python -m unittest discover -s tests -v` | Run 9 Python unit tests (archive, priorities, assets, coverage, case study) |
 | **Case study** | `python -m tools.case_study --check` | Independently recompute the 21-row decision table and verify public match IDs |
 | **Prepare data** | `python -m tools.prepare` | Optional refresh of ChainCC 2026 replay tables and catalogue |
+| **Import GRID series** | `python -m tools.grid_import <file>` | Convert a local GRID LoL `.jsonl` / `.jsonl.zst` feed to a `last-two/1` worksheet (zero data bundled) |
 | **Build matchups** | `python -m tools.matchups` | Rebuild pro same-role matchups and weekly as-of role snapshots |
 | **Train pro model** | `python -m tools.train` | Re-fit the 2017–2026 pro win-rate model (optional NumPy) |
 | **Check draft stages** | `python -m tools.stages` | Re-calibrate draft-stage prefix multipliers on 2025 and score 2026 (optional NumPy) |
