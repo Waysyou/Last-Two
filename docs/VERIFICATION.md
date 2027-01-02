@@ -12,7 +12,7 @@ All checks below target the offline v2.0.0 build and bundled data snapshot with 
 | Browser end-to-end (`tests/browser.mjs`) | **Passed** (no page errors, no outside requests). BO3 (60 manual actions / 30 distinct picks) and BO5 (100 manual actions / 50 distinct picks) played to deciding games; 60 layout checks across both languages, portrait loading, print previews, imports/exports and invalid-import isolation. |
 | Accessibility (`npm run a11y`) | **0 violations across 20 views/dialogs** (`practice`, `denied`, `solution`, `draft`, `stage`, `lab`, `series`, `scout`, `matchups`, `latest`, `position`, `model`, `sources`, `brief`, `new`, `archives`, `library`, `help`, `book`, `impact`) under `wcag2a`, `wcag2aa`, `wcag21a`, `wcag21aa` via axe-core. |
 | Proof export (`npm run proof`) | Exports genuine EN + ZH screenshots across Practice, Draft, Lab, Comparison, Scout, Matchups, Model, Series, Five-games and Answer plus A4 Coach PDFs & Markdown briefs from the bundled HTML after importing all four sample JSONs. |
-| Demo capture dry run (`tools/record.mjs`) | **Passed**: `Checked 18 scenes, 38 clicks` (English default Practice landing, denial, full board, scouting, Last Two matrix, comparison, priority flip, G4 swap, series reservation, estimate modal, method modal and brief note). |
+| Demo capture dry run (`tools/record.mjs`) | **Passed**: `Checked 18 scenes, 38 clicks` (English default Coach Console, denial, full board, scouting, Last Two matrix, comparison, priority flip, G4 swap, series reservation, estimate modal, method modal and brief note). |
 
 ## Statistical & causal validation summaries
 

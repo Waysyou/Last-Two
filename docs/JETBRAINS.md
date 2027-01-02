@@ -19,7 +19,7 @@ The project was developed and verified in **PyCharm 2024.2.1** on Windows. PyCha
 | **Chinese preview** | `python run.py --lang zh` | Open the portable build in Chinese |
 | **Judge preview** | `python run.py --serve --lang en` | Serve `dist/` on `127.0.0.1:8765` in English |
 | **Build and check** | `python run.py --rebuild --check` | Type-check, bundle, verify CSP script SHA-256 and 173 portraits |
-| **Archive tests** | `python -m unittest discover -s tests -v` | Run 9 Python unit tests (archive, priorities, assets, coverage, case study) |
+| **Archive tests** | `python -m unittest discover -s tests -v` | Run 13 Python unit tests (`9` archive/oracle/case-study + `4` synthetic GRID importer) |
 | **Case study** | `python -m tools.case_study --check` | Independently recompute the 21-row decision table and verify public match IDs |
 | **Prepare data** | `python -m tools.prepare` | Optional refresh of ChainCC 2026 replay tables and catalogue |
 | **Import GRID series** | `python -m tools.grid_import <file>` | Convert a local GRID LoL `.jsonl` / `.jsonl.zst` feed to a `last-two/1` worksheet (zero data bundled) |
@@ -34,4 +34,4 @@ Never commit `.cache/`, personal `.idea/` state or private coaching notes. `.run
 
 Open [test_archive.py](../tests/test_archive.py) and step from `test_replay` into [prepare.py](../tools/prepare.py). Confirm that `first_pick` is separated from map side (`Blue`/`Red`): in Cloud9 vs FlyQuest Game 5 (May 23, 2026), Cloud9 is red **and** picks first, giving the closing order **Dr. Mundo → Sejuani → Swain → Azir**. Then inspect `turns` in [case_study.py](../tools/case_study.py) and compare with [lasttwo.ts](../src/lasttwo.ts) via `npm run audit:model`.
 
-The JetBrains/Python runner passes **9 tests**, and all four training/analysis modules import cleanly with `numpy==2.5.2` inside `.venv`. See [VERIFICATION.md](VERIFICATION.md) for the complete test matrix and honest scope limits.
+The JetBrains/Python runner passes **13 tests**, and all four training/analysis modules import cleanly with `numpy==2.5.2` inside `.venv`. See [VERIFICATION.md](VERIFICATION.md) for the complete test matrix and honest scope limits.

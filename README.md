@@ -12,15 +12,15 @@
 
 Cloud9 and FlyQuest enter Game 5 tied at 2–2. Forty champions are already locked. Poppy and Trundle are banned in rehearsal. What if FlyQuest also denies Swain?
 
-Three example finishes collapse to zero. One additional drill—**Vi + Lissandra**—keeps a legal answer alive and lifts coverage against one targeted pick from **5 / 21 to 13 / 21** across the same ban pairs. The evidence panel immediately flags the catch: Cloud9 had **4** prior Vi jungle games and **0** Lissandra mid games across the 55 earlier games in the sample. Toggle **Both roles seen** to inspect the more familiar Sejuani + Ahri option (7 / 21).
+Three example finishes collapse to zero. One additional drill—**Vi + Lissandra**—keeps a legal answer alive and lifts coverage against one targeted pick from **5 / 21 to 13 / 21** across the same ban pairs. The evidence panel immediately flags the catch: Cloud9 had **4** prior Vi jungle games and **0** Lissandra mid games across the 55 earlier games in the sample. Toggle **Both roles seen** to inspect **Sejuani + Ahri** (`7 / 21`, with prior role picks `6` and `1` and prior joint appearances `0 / 55`).
 
-Version **2.0.0** adds a focused practice-first landing screen, a strictly forward-validated **pro win-rate model** with **draft-stage prefix estimates**, **role/patch matchup lookups** backed by an independent **high-elo EUW ranked dataset**, and a **causal replay check** that keeps claims conservative.
+Version **2.0.0** opens on a zero-click **Coach Console** (four-metric strip, 21-pair upper-triangle risk grid, `G4` Fearless lock badges, dynamic turn-12 Game 5 accuracy of `54%`, `n=59`, and a single-click denial simulation), plus a strictly forward-validated **pro win-rate model** with **draft-stage prefix estimates**, **role/patch matchup lookups** backed by an independent **high-elo EUW ranked dataset**, and a **causal replay check** that keeps claims conservative.
 
 This is an independent entry for the [Cloud9 × JetBrains hackathon, Category 2](https://cloud9.devpost.com/details/submission-specifics). Coverage counts draft scenarios, and win-rate estimates come with explicit sample sizes, patch context and Game 5 uncertainty warnings.
 
 ## Open it
 
-The release includes a single portable **Last-Two.html** (`12.03 MiB`). Double-click it in a current desktop browser. **Both the portable file and the hosted build default to English**; click **中文** at the top right for Chinese. No account, API key, installation or network connection is needed after download.
+The release includes a single portable **Last-Two.html** (`12.06 MiB`, `12,641,388` bytes). Double-click it in a current desktop browser. **The portable file defaults to English**; click **中文** at the top right for Chinese. No account, API key, installation or network connection is needed after download.
 
 To run from source, use Python 3.11+ and Node.js with npm. Development used Python 3.13.5 and Node.js 24.16.0. Runtime data, fonts and all 173 champion portraits are bundled.
 
@@ -36,7 +36,7 @@ To deploy online, serve `dist/` unchanged over HTTPS with `index.html` at the ro
 
 ## Reproduce the decision in 90 seconds
 
-1. **Practice** opens on the tied Game 5 scenario (C9 is red **and** picks first). Click **Let FLY take Swain** to see zero surviving example lines, preview **Vi + Lissandra**, then click **Open full draft**.
+1. **Coach Console** opens on the tied Game 5 scenario (C9 is red **and** picks first) with four summary metrics, the 21-pair upper-triangle risk grid, `G4` Fearless lock badges and turn-12 G5 accuracy (`54%`, `n=59`). Click **Let FLY take Swain** to see zero surviving example lines, preview **Vi + Lissandra**, then click **Open draft**.
 2. **Draft** starts after turn 12. Type `J4` to inspect the earlier lock, press Escape to clear, and open **Win estimate** at any turn to inspect the phase-specific probability estimate (previews never alter the draft).
 3. **Scout** separates **Teams** (Neeko's 1/30 vs. 3/7 shift across stages before the series opened) and **Matchups** (pro patch/role evidence kept strictly separate from EUW Master+ ranked data, plus opt-in external OP.GG lookup links).
 4. **Last Two** tests 7 champions (21 unordered ban pairs). Ban Swain + Trundle to break all active lines. Ban Poppy + Trundle and simulate a Swain denial, then add **Vi + Lissandra** to watch the 8 newly guaranteed cases appear. Toggle **Pick order** to see the best drill change.
@@ -46,7 +46,7 @@ To deploy online, serve `dist/` unchanged over HTTPS with `index.html` at the ro
 
 ## What is new in 2.0.0
 
-- **Practice-first landing flow (`src/Practice.tsx`)**: A single clear question on first load before revealing the full 20-turn draft room, matrix, scouting tabs and planner.
+- **Zero-click Coach Console (`src/Practice.tsx`)**: Immediately shows four key metrics, all 21 unique ban-pair cells in an accessible upper-triangle risk grid, `G4` lock badges on Fearless shifts, dynamic turn-12 Game 5 accuracy (`54%`, `n=59`), and a single-click Swain denial check before opening the full 20-turn workspace.
 - **Strictly forward pro win-rate & draft-stage estimates (`tools/train.py`, `tools/stages.py`)**: Trained on 84,450 valid ChainCC pro games (`2017–2025`, out of 94,057 valid / 96,317 total through `2026-12-20`). On 2026 held-out games (`n = 9,607`), full-draft accuracy is **63.30%** vs. **62.20%** team-only and **53.64%** blue-side baseline. On `9,423` complete pick/ban test drafts, phase accuracy moves from **62.25%** (turns 0–6) to **62.64%** (turn 12) and **63.37%** (turn 20); Game 5 (`n = 59`) is flagged separately rather than borrowing full-sample accuracy.
 - **Independent high-elo matchup layer (`tools/matchups.py`, `tools/ranked.py`)**: Separates pro patch-aware lane comparisons from **166,709** EUW Master/GM/Challenger games (`2026-10-24` to `2026-11-22`, Kaggle MIT dataset). Ranked test accuracy (`n = 28,023`): **52.65%** side, **53.68%** role, **53.77%** role+pair. External OP.GG links open live pages on click and supply no bundled or trained data.
 - **Causal replay check (`tools/replay-check.ts`)**: Across the latest 224 series (`1,252` team perspectives, `68` anchor conflicts removed → `1,184` comparable), adding a 4th practice pair raised committed legal replies from **1,098** to **1,143** (Last Two) vs. **1,138** (frequency baseline); Game 5 (`n = 110`): `106 / 109 / 107`. Because the 5-case gap is small, docs claim only that adding a backup pair helps—not that our ranking universally beats frequency.

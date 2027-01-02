@@ -5,8 +5,8 @@ It opens in English by default. Click 中文 at the top right for Chinese.
 No account, installation or network connection is required.
 
 Start with the Cloud9 vs FlyQuest Game 5 scenario (2-2, 40 Fearless locks).
-1. On the Practice screen, click "Let FLY take Swain" to see zero pairs left.
-2. Preview Vi + Lissandra, then click "Open full draft" for the 20-turn board.
+1. On the Coach Console, click "Let FLY take Swain" to see zero pairs left.
+2. Preview Vi + Lissandra, then click "Open draft" for the 20-turn board.
 3. Click Win estimate to inspect stage-aware probability (previews never edit BP).
 4. Open Last Two to explore all 21 ban pairs, pick-order flips and role counts.
 5. Open Scout > Matchups for patch-aware pro comparisons and separate EUW ranked data.

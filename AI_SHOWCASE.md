@@ -10,8 +10,8 @@ An early prototype treated map side as a proxy for pick order. It looked clean a
 
 In **PyCharm** we separated `blue`/`red` from `first_pick` and made the rule executable inside [test_archive.py](tests/test_archive.py). Running the Python unittest suite forces the reconstructed closing order to be **Dr. Mundo → Sejuani → Swain → Azir**. That distinction changes the recommendation itself:
 
-- **Picking first (1 denial)**: adding **Vi + Lissandra** lifts coverage from `5/21` to **`13/21`**; **Sejuani + Ahri** reaches `7/21`.
-- **Picking second (1 denial)**: **Vi + Lissandra** stays at `6/21`, while **Sejuani + Ahri** jumps to **`12/21`**.
+- **Picking first (1 denial)**: adding **Vi + Lissandra** lifts coverage from `5/21` to **`13/21`**; **Sejuani + Ahri** reaches `7/21` (prior role picks `6/1`, prior joint appearances `0/55`).
+- **Picking second (1 denial)**: **Vi + Lissandra** stays at `6/21`, while **Sejuani + Ahri** jumps to **`12/21`** (prior role picks `6/1`, prior joint appearances `0/55`).
 
 ## 2. Two independent implementations with different jobs
 

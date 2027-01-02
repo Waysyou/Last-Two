@@ -10,9 +10,9 @@ It is Game 5, tied 2–2. Forty champions are locked. Cloud9 needs a jungler and
 
 ## What it does
 
-**Last Two 2.0** opens straight into a single playable question—*what happens if FlyQuest takes Swain?*—before expanding into a complete offline workspace:
+**Last Two 2.0** opens on a zero-click **Coach Console**—four key metrics, a 21-pair upper-triangle risk grid, `G4` Fearless lock badges, dynamic turn-12 Game 5 accuracy (`54%`, `n=59`), and a single-click Swain denial check—before opening the full offline workspace:
 
-- **Practice-first landing & full 20-turn draft**: Test a Game 5 denial in one click, or step through all 20 turns of BO3/BO5 Fearless drafts with independent map side and pick priority, multilingual search (`J4`, `MF`, `TF`, `LB`, `ASol`, `TK`, CJK), undo/redo, branches and manual role pins.
+- **Coach Console & full 20-turn draft**: See wipeout ban pairs immediately, test the Swain denial in one click, or click **Open draft** to step through all 20 turns of BO3/BO5 Fearless drafts with independent map side and pick priority, multilingual search (`J4`, `MF`, `TF`, `LB`, `ASol`, `TK`, CJK), undo/redo, branches and manual role pins.
 - **Last Two counterfactual lab**: Enumerate every unordered pair of opposing phase-2 bans, simulate 0, 1 or 2 targeted denials, rank one extra practice drill, inspect newly guaranteed cases, and check **prior team role appearances** before committing scrim time.
 - **Five-game Series planner**: Swap an earlier game pick (e.g. Game 4 Wukong → Sejuani) and compare coverage on the exact subset of legal ban pairs shared by both branches; reserve a Game 5 pair across all 50 slots via rectangular Hungarian matching.
 - **Teams & Matchups scouting**: Separate pre-series team tendencies (with small-sample shift checks like FlyQuest Neeko 1/30 vs. 3/7), patch-aware pro lane matchups, and an independent EUW Master+ ranked dataset—plus opt-in OP.GG lookup links that never bundle scraped pages.
@@ -29,18 +29,18 @@ It is Game 5, tied 2–2. Forty champions are locked. Cloud9 needs a jungler and
 ## How we built it
 
 - **PyCharm 2024.2.1** anchors the Python data pipeline, archive parser, independent reply enumerator (`tools/oracle.py`), matchup builder and optional NumPy model trainers (`requirements-train.txt`), all exposed as shared Run configurations in `.run/` (defaulting to English, with a separate Chinese preview).
-- **React 19 + TypeScript** run all draft logic, coverage checks, Hungarian slot matching and calibrated model inference locally in the browser. A single `12.03 MiB` offline HTML bundles data, fonts and 173 portraits with a strict SHA-256 CSP—zero accounts, keys, backend or client hooks.
-- **Cross-checked verification**: `9` Python tests, `36` TypeScript tests, `113,694` Python↔TS stage parity checks (`max diff 1.36e-6`), `20` WCAG axe-core views (`0` violations), `60` responsive layout checks, and BO3/BO5 played manually to deciding games (60/100 actions). Codex and local terminal tools assisted development.
+- **React 19 + TypeScript** run all draft logic, coverage checks, Hungarian slot matching and calibrated model inference locally in the browser. A single `12.06 MiB` (`12,641,388` bytes) offline HTML bundles data, fonts and 173 portraits with a strict SHA-256 CSP—zero accounts, keys, backend or client hooks.
+- **Cross-checked verification**: `13` Python tests (`9` archive/oracle/case-study + `4` synthetic GRID importer), `36` TypeScript tests, `113,694` Python↔TS stage parity checks (`max diff 1.36e-6`), `20` WCAG axe-core views (`0` violations), `60` responsive layout checks, and BO3/BO5 played manually to deciding games (60/100 actions). Codex and local terminal tools assisted development.
 
 ## What we learned
 
-1. **Red side can pick first.** Separating map side from `first_pick` flips which drill matters most (`Vi + Lissandra` leads picking first, `13/21`; `Sejuani + Ahri` leads picking second with one denial, `12/21`).
+1. **Red side can pick first.** Separating map side from `first_pick` flips which drill matters most (`Vi + Lissandra` leads picking first, `13/21`; `Sejuani + Ahri` leads picking second with one denial, `12/21`, with prior joint count `0/55`).
 2. **Counterfactuals need shared legal domains.** Swapping G4 Wukong for Sejuani leaves 15 ban pairs legal in both branches (coverage `3 → 1`).
 3. **Causal replay exposes hidden assumptions.** Locking a second-pick response before seeing the opponent's actual choice removed `68` conflicting perspectives and narrowed the gap between ordering heuristics—preventing overclaiming.
 
 ## Next validation
 
-Run two timed preparation tasks with LoL coaches/analysts on the same archived series: measure time to find a breaking ban pair, rate of illegal Fearless reservations, and whether staff can explain the fallback without opening a spreadsheet. Optionally add a lightweight GRID `.jsonl.zst` importer for teams supplying private event-level scrim/tournament logs.
+Run two timed preparation tasks with LoL coaches/analysts on the same archived series: measure time to find a breaking ban pair, rate of illegal Fearless reservations, and whether staff can explain the fallback without opening a spreadsheet. The local GRID `.jsonl.zst` importer is already implemented in `tools/grid_import.py`; future validation may test additional authorized team feeds with zero GRID data retained or redistributed.
 
 ## Sources & legal
 
