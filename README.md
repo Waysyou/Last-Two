@@ -6,7 +6,7 @@
 
 **Not another draft dashboard. A Fearless draft room built around one coaching question: which two bans break your Game 5 plan—and which one extra pairing to practice tonight.**
 
-[Case study](docs/CASE_STUDY.md) · [Method](docs/METHOD.md) · [PyCharm](docs/JETBRAINS.md) · [Verification](docs/VERIFICATION.md) · [中文指南](docs/使用说明.md) · [Credits](THIRD_PARTY.md)
+[**Live Demo**](https://waysyou.github.io/Last-Two/) · [Case study](docs/CASE_STUDY.md) · [Method](docs/METHOD.md) · [PyCharm](docs/JETBRAINS.md) · [Verification](docs/VERIFICATION.md) · [中文指南](docs/使用说明.md) · [Credits](THIRD_PARTY.md)
 
 ![Last Two showing Cloud9's remaining jungle and mid combinations under each pair of bans](docs/screens/lab.png)
 
@@ -20,7 +20,7 @@ This is an independent entry for the [Cloud9 × JetBrains hackathon, Category 2]
 
 ## Open it
 
-The release includes a single portable **Last-Two.html** (`12.06 MiB`, `12,641,388` bytes). Double-click it in a current desktop browser. **The portable file defaults to English**; click **中文** at the top right for Chinese. No account, API key, installation or network connection is needed after download.
+Open the [**live hosted demo**](https://waysyou.github.io/Last-Two/) directly in your browser, or download the single portable **Last-Two.html** (`12.06 MiB`, `12,641,388` bytes) and double-click it offline. **Both default to English**; click **中文** at the top right for Chinese. No account, API key, installation or network connection is needed after loading.
 
 To run from source, use Python 3.11+ and Node.js with npm. Development used Python 3.13.5 and Node.js 24.16.0. Runtime data, fonts and all 173 champion portraits are bundled.
 

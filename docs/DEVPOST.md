@@ -2,7 +2,7 @@
 
 **Not another draft dashboard—a Fearless draft room that tells coaches which two bans break a Game 5 plan and which one extra practice pairing keeps the draft alive.**
 
-Category 2 · League of Legends · Macro Scouting & Draft Management System
+Category 2 · League of Legends · Macro Scouting & Draft Management System · [Live Demo](https://waysyou.github.io/Last-Two/) · [GitHub](https://github.com/Waysyou/Last-Two)
 
 ## Inspiration
 
